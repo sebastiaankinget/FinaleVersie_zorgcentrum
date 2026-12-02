@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Sebas\\source\\repos\\Solution1\\infrastructuur\\infrastructuur.csproj": {}
+    "C:\\Repos\\FinaleVersie_zorgcentrum\\infrastructuur\\infrastructuur.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Sebas\\source\\repos\\Solution1\\infrastructuur\\infrastructuur.csproj": {
+    "C:\\Repos\\FinaleVersie_zorgcentrum\\infrastructuur\\infrastructuur.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Sebas\\source\\repos\\Solution1\\infrastructuur\\infrastructuur.csproj",
+        "projectUniqueName": "C:\\Repos\\FinaleVersie_zorgcentrum\\infrastructuur\\infrastructuur.csproj",
         "projectName": "infrastructuur",
-        "projectPath": "C:\\Users\\Sebas\\source\\repos\\Solution1\\infrastructuur\\infrastructuur.csproj",
+        "projectPath": "C:\\Repos\\FinaleVersie_zorgcentrum\\infrastructuur\\infrastructuur.csproj",
         "packagesPath": "C:\\Users\\Sebas\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Sebas\\source\\repos\\Solution1\\infrastructuur\\obj\\",
+        "outputPath": "C:\\Repos\\FinaleVersie_zorgcentrum\\infrastructuur\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

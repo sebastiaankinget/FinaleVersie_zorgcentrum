@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Sebas\\source\\repos\\Solution1\\HelloWPF\\HelloWPF.csproj": {}
+    "C:\\Repos\\FinaleVersie_zorgcentrum\\HelloWPF\\HelloWPF.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Sebas\\source\\repos\\Solution1\\HelloWPF\\HelloWPF.csproj": {
+    "C:\\Repos\\FinaleVersie_zorgcentrum\\HelloWPF\\HelloWPF.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Sebas\\source\\repos\\Solution1\\HelloWPF\\HelloWPF.csproj",
+        "projectUniqueName": "C:\\Repos\\FinaleVersie_zorgcentrum\\HelloWPF\\HelloWPF.csproj",
         "projectName": "HelloWPF",
-        "projectPath": "C:\\Users\\Sebas\\source\\repos\\Solution1\\HelloWPF\\HelloWPF.csproj",
+        "projectPath": "C:\\Repos\\FinaleVersie_zorgcentrum\\HelloWPF\\HelloWPF.csproj",
         "packagesPath": "C:\\Users\\Sebas\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Sebas\\source\\repos\\Solution1\\HelloWPF\\obj\\",
+        "outputPath": "C:\\Repos\\FinaleVersie_zorgcentrum\\HelloWPF\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

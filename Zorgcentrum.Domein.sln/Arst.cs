@@ -54,7 +54,11 @@ namespace Zorgcentrum.domein
             Specialisatie = specialisatie;
         }
 
-
+        public static Arts Create(string rijksregisternummer, string naam, string voornaam, string rIZIV, string specialisatie, string[] afdelingen)
+        {
+            
+            return new Arts(rijksregisternummer, naam, voornaam, rIZIV, specialisatie, afdelingen);
+        }
 
 
 

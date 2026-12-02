@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Sebas\\source\\repos\\Solution1\\Presentatie\\Presentatie.csproj": {}
+    "C:\\Repos\\FinaleVersie_zorgcentrum\\Presentatie\\Presentatie.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Sebas\\source\\repos\\Solution1\\infrastructuur\\infrastructuur.csproj": {
+    "C:\\Repos\\FinaleVersie_zorgcentrum\\infrastructuur\\infrastructuur.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Sebas\\source\\repos\\Solution1\\infrastructuur\\infrastructuur.csproj",
+        "projectUniqueName": "C:\\Repos\\FinaleVersie_zorgcentrum\\infrastructuur\\infrastructuur.csproj",
         "projectName": "infrastructuur",
-        "projectPath": "C:\\Users\\Sebas\\source\\repos\\Solution1\\infrastructuur\\infrastructuur.csproj",
+        "projectPath": "C:\\Repos\\FinaleVersie_zorgcentrum\\infrastructuur\\infrastructuur.csproj",
         "packagesPath": "C:\\Users\\Sebas\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Sebas\\source\\repos\\Solution1\\infrastructuur\\obj\\",
+        "outputPath": "C:\\Repos\\FinaleVersie_zorgcentrum\\infrastructuur\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -352,14 +352,14 @@
         }
       }
     },
-    "C:\\Users\\Sebas\\source\\repos\\Solution1\\Presentatie\\Presentatie.csproj": {
+    "C:\\Repos\\FinaleVersie_zorgcentrum\\Presentatie\\Presentatie.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Sebas\\source\\repos\\Solution1\\Presentatie\\Presentatie.csproj",
+        "projectUniqueName": "C:\\Repos\\FinaleVersie_zorgcentrum\\Presentatie\\Presentatie.csproj",
         "projectName": "Presentatie",
-        "projectPath": "C:\\Users\\Sebas\\source\\repos\\Solution1\\Presentatie\\Presentatie.csproj",
+        "projectPath": "C:\\Repos\\FinaleVersie_zorgcentrum\\Presentatie\\Presentatie.csproj",
         "packagesPath": "C:\\Users\\Sebas\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Sebas\\source\\repos\\Solution1\\Presentatie\\obj\\",
+        "outputPath": "C:\\Repos\\FinaleVersie_zorgcentrum\\Presentatie\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -382,8 +382,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\Sebas\\source\\repos\\Solution1\\Zorgcentrum.ApplicationServices\\Zorgcentrum.ApplicationServices.csproj": {
-                "projectPath": "C:\\Users\\Sebas\\source\\repos\\Solution1\\Zorgcentrum.ApplicationServices\\Zorgcentrum.ApplicationServices.csproj"
+              "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.ApplicationServices\\Zorgcentrum.ApplicationServices.csproj": {
+                "projectPath": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.ApplicationServices\\Zorgcentrum.ApplicationServices.csproj"
               }
             }
           }
@@ -698,14 +698,14 @@
         }
       }
     },
-    "C:\\Users\\Sebas\\source\\repos\\Solution1\\Zorgcentrum.ApplicationServices\\Zorgcentrum.ApplicationServices.csproj": {
+    "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.ApplicationServices\\Zorgcentrum.ApplicationServices.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Sebas\\source\\repos\\Solution1\\Zorgcentrum.ApplicationServices\\Zorgcentrum.ApplicationServices.csproj",
+        "projectUniqueName": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.ApplicationServices\\Zorgcentrum.ApplicationServices.csproj",
         "projectName": "Zorgcentrum.ApplicationServices",
-        "projectPath": "C:\\Users\\Sebas\\source\\repos\\Solution1\\Zorgcentrum.ApplicationServices\\Zorgcentrum.ApplicationServices.csproj",
+        "projectPath": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.ApplicationServices\\Zorgcentrum.ApplicationServices.csproj",
         "packagesPath": "C:\\Users\\Sebas\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Sebas\\source\\repos\\Solution1\\Zorgcentrum.ApplicationServices\\obj\\",
+        "outputPath": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.ApplicationServices\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -728,11 +728,11 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\Sebas\\source\\repos\\Solution1\\infrastructuur\\infrastructuur.csproj": {
-                "projectPath": "C:\\Users\\Sebas\\source\\repos\\Solution1\\infrastructuur\\infrastructuur.csproj"
+              "C:\\Repos\\FinaleVersie_zorgcentrum\\infrastructuur\\infrastructuur.csproj": {
+                "projectPath": "C:\\Repos\\FinaleVersie_zorgcentrum\\infrastructuur\\infrastructuur.csproj"
               },
-              "C:\\Users\\Sebas\\source\\repos\\Solution1\\Zorgcentrum.Domein.sln\\Zorgcentrum.Domein.sln.csproj": {
-                "projectPath": "C:\\Users\\Sebas\\source\\repos\\Solution1\\Zorgcentrum.Domein.sln\\Zorgcentrum.Domein.sln.csproj"
+              "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.Domein.sln\\Zorgcentrum.Domein.sln.csproj": {
+                "projectPath": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.Domein.sln\\Zorgcentrum.Domein.sln.csproj"
               }
             }
           }
@@ -1047,14 +1047,14 @@
         }
       }
     },
-    "C:\\Users\\Sebas\\source\\repos\\Solution1\\Zorgcentrum.Domein.sln\\Zorgcentrum.Domein.sln.csproj": {
+    "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.Domein.sln\\Zorgcentrum.Domein.sln.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Sebas\\source\\repos\\Solution1\\Zorgcentrum.Domein.sln\\Zorgcentrum.Domein.sln.csproj",
+        "projectUniqueName": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.Domein.sln\\Zorgcentrum.Domein.sln.csproj",
         "projectName": "Zorgcentrum.Domein.sln",
-        "projectPath": "C:\\Users\\Sebas\\source\\repos\\Solution1\\Zorgcentrum.Domein.sln\\Zorgcentrum.Domein.sln.csproj",
+        "projectPath": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.Domein.sln\\Zorgcentrum.Domein.sln.csproj",
         "packagesPath": "C:\\Users\\Sebas\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Sebas\\source\\repos\\Solution1\\Zorgcentrum.Domein.sln\\obj\\",
+        "outputPath": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.Domein.sln\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
