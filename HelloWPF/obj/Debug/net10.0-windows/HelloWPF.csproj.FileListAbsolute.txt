@@ -1,0 +1,8 @@
+C:\Repos\FinaleVersie_zorgcentrum\HelloWPF\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Repos\FinaleVersie_zorgcentrum\HelloWPF\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Repos\FinaleVersie_zorgcentrum\HelloWPF\obj\Debug\net10.0-windows\App.g.cs
+C:\Repos\FinaleVersie_zorgcentrum\HelloWPF\obj\Debug\net10.0-windows\HelloWPF_MarkupCompile.cache
+C:\Repos\FinaleVersie_zorgcentrum\HelloWPF\obj\Debug\net10.0-windows\HelloWPF_MarkupCompile.lref
+C:\Repos\FinaleVersie_zorgcentrum\HelloWPF\obj\Debug\net10.0-windows\HelloWPF.dll
+C:\Repos\FinaleVersie_zorgcentrum\HelloWPF\obj\Debug\net10.0-windows\refint\HelloWPF.dll
+C:\Repos\FinaleVersie_zorgcentrum\HelloWPF\obj\Debug\net10.0-windows\HelloWPF.pdb

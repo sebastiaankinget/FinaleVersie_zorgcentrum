@@ -2,20 +2,24 @@
   <Folder Name="/Application Services/">
     <Project Path="Zorgcentrum.ApplicationServices/Zorgcentrum.ApplicationServices.csproj" Id="8a81fa62-ae4d-46eb-b489-d26b54b724a9" />
   </Folder>
-  <Folder Name="/Buildingblocks/" />
+  <Folder Name="/Buildingblocks/">
+    <Project Path="Zorgcentrum.BuildingBlocks/Zorgcentrum.BuildingBlocks.csproj" Id="855079be-cbc3-4e27-8169-7c712267dc8d" />
+  </Folder>
   <Folder Name="/Domein/">
     <Project Path="Zorgcentrum.Domein.sln/Zorgcentrum.Domein.sln.csproj" />
   </Folder>
   <Folder Name="/Infrastructuur/">
-    <File Path="../../../../../Repos/OpdrachtZorgcentrum/source/repos/wpf/Zorgcentrum/infrastructuur/create_Afdelingen.sql" />
-    <File Path="../../../../../Repos/OpdrachtZorgcentrum/source/repos/wpf/Zorgcentrum/infrastructuur/create_Afspraken.sql" />
-    <File Path="../../../../../Repos/OpdrachtZorgcentrum/source/repos/wpf/Zorgcentrum/infrastructuur/create_Artsen.sql" />
-    <File Path="../../../../../Repos/OpdrachtZorgcentrum/source/repos/wpf/Zorgcentrum/infrastructuur/create_Patiënten.sql" />
+    <File Path="../OpdrachtZorgcentrum/source/repos/wpf/Zorgcentrum/infrastructuur/create_Afdelingen.sql" />
+    <File Path="../OpdrachtZorgcentrum/source/repos/wpf/Zorgcentrum/infrastructuur/create_Afspraken.sql" />
+    <File Path="../OpdrachtZorgcentrum/source/repos/wpf/Zorgcentrum/infrastructuur/create_Artsen.sql" />
+    <File Path="../OpdrachtZorgcentrum/source/repos/wpf/Zorgcentrum/infrastructuur/create_Patiënten.sql" />
     <Project Path="infrastructuur/infrastructuur.csproj" Id="a52749fa-4634-4e14-8c76-8e1cf1c382ec" />
   </Folder>
   <Folder Name="/Presentatie/">
-    <Project Path="HelloWPF/HelloWPF.csproj" Id="db355a6b-ca6c-47a5-be73-e77d6b1c9e92" />
+    <Project Path="helloWP/helloWP.csproj" Id="f405ea02-e4c1-4115-8ba5-333b3924aa14" />
     <Project Path="Presentatie/Presentatie.csproj" Id="899d3a81-7bc9-40ff-9bfc-40e7e205ca60" />
   </Folder>
-  <Folder Name="/Test/" />
+  <Folder Name="/Test/">
+    <Project Path="Zorgcentrum.domein.Test2/Zorgcentrum.domein.Test2.csproj" Id="88e46df8-7452-4c00-bb57-0e647e190fc6" />
+  </Folder>
 </Solution>
