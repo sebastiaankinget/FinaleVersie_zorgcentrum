@@ -1,6 +1,4 @@
-﻿
-
-namespace Zorgcentrum.BuildingBlocks.Results;
+﻿namespace Zorgcentrum.BuildingBlocks.Result;
 
 public class Result
 {

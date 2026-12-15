@@ -24,3 +24,6 @@ C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.Domein.sln\obj\Debug\net10.0\refin
 C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.Domein.sln\obj\Debug\net10.0\Zorgcentrum.Domein.sln.pdb
 C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.Domein.sln\obj\Debug\net10.0\ref\Zorgcentrum.Domein.sln.dll
 C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.Domein.sln\obj\Debug\net10.0\Zorgcent.7FA109BE.Up2Date
+C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.Domein.sln\obj\Debug\net10.0\Zorgcentrum.Domein.sln.csproj.AssemblyReference.cache
+C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.Domein.sln\bin\Debug\net10.0\Zorgcentrum.BuildingBlocks.dll
+C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.Domein.sln\bin\Debug\net10.0\Zorgcentrum.BuildingBlocks.pdb

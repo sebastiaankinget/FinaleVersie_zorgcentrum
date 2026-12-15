@@ -281,6 +281,18 @@
           }
         }
       },
+      "NUnit/5.0.0": {
+        "runtime": {
+          "lib/net10.0/nunit.framework.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0"
+          },
+          "lib/net10.0/nunit.framework.legacy.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0"
+          }
+        }
+      },
       "xunit/2.9.3": {
         "dependencies": {
           "xunit.assert": "2.9.3",
@@ -331,7 +343,19 @@
           }
         }
       },
+      "Zorgcentrum.BuildingBlocks/1.0.0": {
+        "runtime": {
+          "Zorgcentrum.BuildingBlocks.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
       "Zorgcentrum.Domein.sln/1.0.0": {
+        "dependencies": {
+          "NUnit": "5.0.0",
+          "Zorgcentrum.BuildingBlocks": "1.0.0"
+        },
         "runtime": {
           "Zorgcentrum.Domein.sln.dll": {
             "assemblyVersion": "1.0.0.0",
@@ -382,6 +406,13 @@
       "path": "newtonsoft.json/13.0.3",
       "hashPath": "newtonsoft.json.13.0.3.nupkg.sha512"
     },
+    "NUnit/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tW5Juazgh4CI4pXo5c9c2J9J4i9vwZMm/FJ+gRRe0plJHLCz7Ck/raPuE5q1xWmLAUwpao4Ht1Uy1uRN3Wo5sw==",
+      "path": "nunit/5.0.0",
+      "hashPath": "nunit.5.0.0.nupkg.sha512"
+    },
     "xunit/2.9.3": {
       "type": "package",
       "serviceable": true,
@@ -423,6 +454,11 @@
       "sha512": "sha512-yMb6vMESlSrE3Wfj7V6cjQ3S4TXdXpRqYeNEI3zsX31uTsGMJjEw6oD5F5u1cHnMptjhEECnmZSsPxB6ChZHDQ==",
       "path": "xunit.extensibility.execution/2.9.3",
       "hashPath": "xunit.extensibility.execution.2.9.3.nupkg.sha512"
+    },
+    "Zorgcentrum.BuildingBlocks/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
     },
     "Zorgcentrum.Domein.sln/1.0.0": {
       "type": "project",

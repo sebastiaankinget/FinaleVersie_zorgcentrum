@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Zorgcentrum.BuildingBlocks")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+177521d62923d5aecf8c2f2f17e143e912d58a5c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+920a6d566b478ee9a8755af5d4e988313be0d539")]
 [assembly: System.Reflection.AssemblyProductAttribute("Zorgcentrum.BuildingBlocks")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Zorgcentrum.BuildingBlocks")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -290,7 +290,8 @@
   },
   "projectFileDependencyGroups": {
     "net10.0": [
-      "Zorgcentrum.ApplicationServices >= 1.0.0"
+      "Zorgcentrum.ApplicationServices >= 1.0.0",
+      "Zorgcentrum.Domein.sln >= 1.0.0"
     ]
   },
   "packageFolders": {
@@ -329,6 +330,9 @@
           "projectReferences": {
             "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.ApplicationServices\\Zorgcentrum.ApplicationServices.csproj": {
               "projectPath": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.ApplicationServices\\Zorgcentrum.ApplicationServices.csproj"
+            },
+            "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.Domein.sln\\Zorgcentrum.Domein.sln.csproj": {
+              "projectPath": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.Domein.sln\\Zorgcentrum.Domein.sln.csproj"
             }
           }
         }
@@ -343,7 +347,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.400"
+      "SdkAnalysisLevel": "11.0.100"
     },
     "frameworks": {
       "net10.0": {
@@ -365,7 +369,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

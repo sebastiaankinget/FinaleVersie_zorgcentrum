@@ -1,0 +1,13 @@
+C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.BuildingBlocks\obj\Debug\net10.0\Zorgcentrum.BuildingBlocks.GeneratedMSBuildEditorConfig.editorconfig
+C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.BuildingBlocks\obj\Debug\net10.0\Zorgcentrum.BuildingBlocks.AssemblyInfoInputs.cache
+C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.BuildingBlocks\obj\Debug\net10.0\Zorgcentrum.BuildingBlocks.AssemblyInfo.cs
+C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.BuildingBlocks\obj\Debug\net10.0\Zorgcentrum.BuildingBlocks.csproj.CoreCompileInputs.cache
+C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.BuildingBlocks\obj\Debug\net10.0\Zorgcentrum.BuildingBlocks.sourcelink.json
+C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.BuildingBlocks\bin\Debug\net10.0\Zorgcentrum.BuildingBlocks.deps.json
+C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.BuildingBlocks\bin\Debug\net10.0\Zorgcentrum.BuildingBlocks.dll
+C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.BuildingBlocks\bin\Debug\net10.0\Zorgcentrum.BuildingBlocks.pdb
+C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.BuildingBlocks\obj\Debug\net10.0\Zorgcentrum.BuildingBlocks.dll
+C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.BuildingBlocks\obj\Debug\net10.0\refint\Zorgcentrum.BuildingBlocks.dll
+C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.BuildingBlocks\obj\Debug\net10.0\Zorgcentrum.BuildingBlocks.pdb
+C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.BuildingBlocks\obj\Debug\net10.0\ref\Zorgcentrum.BuildingBlocks.dll
+C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.BuildingBlocks\obj\Debug\net10.0\Zorgcent.19BF2855.Up2Date

@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Runtime.InteropServices;
 using System.Text;
 
-namespace Zorgcentrum.BuildingBlocks.Results;
+namespace Zorgcentrum.BuildingBlocks.Result;
 
 public record Error
 {

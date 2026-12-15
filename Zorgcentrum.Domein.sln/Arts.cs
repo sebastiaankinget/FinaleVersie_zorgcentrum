@@ -5,7 +5,7 @@ using System.Net.NetworkInformation;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Markup;
-using Zorgcentrum.BuildingBlocks.Results;
+using Zorgcentrum.BuildingBlocks.Result;
 using Zorgcentrum.domein;
 namespace Zorgcentrum.domein
 {
@@ -21,22 +21,17 @@ namespace Zorgcentrum.domein
 
         }
 
-
         private string _RIZIV;
-
         public string RIZIV
         {
             get => _RIZIV;
             init
             {
-
-
                 _RIZIV = value;
             }
         }
+
         private string _specialisatie;
-
-
         public string Specialisatie
         {
             get => _specialisatie;
@@ -55,36 +50,93 @@ namespace Zorgcentrum.domein
             Specialisatie = specialisatie;
         }
 
-        public static Arts Create(string rijksregisternummer, string naam, string voornaam, string rIZIV, string specialisatie, string[] afdelingen)
+        // TODO: public static Arts Create(string rijksregisternummer, string naam, string voornaam, string rIZIV, string specialisatie, string[] afdelingen)
+        // ToDo: rIZIV => RIZIV? 
+        public static Result<Arts> Create(string rijksregisternummer, string naam, string voornaam, string rIZIV, string specialisatie, string[] afdelingen)
         {
             var errors = new List<Error>();
 
-            if ( rIZIV.Length != 14)
+
+            string rijkregisternummereerste9 = "";
+
+            for (int i = 0; i < 12; i++)
             {
-                errors.Add(Error.Create("RIZIV moet 11 nummers bevatten."));
+                if (char.IsDigit(rijksregisternummer[i]))
+                {
+                    rijkregisternummereerste9 += rijksregisternummer[i];
+                }
             }
 
+            long rijkregisternummereerste9GedeeldDoor97 = long.Parse(rijkregisternummereerste9) / 97;
 
-            if (errors.Any())
+            long rijkregisternummereerste9VermenigvuldigdDoor97 = rijkregisternummereerste9GedeeldDoor97 * 97;
+
+            long module97 = long.Parse(rijkregisternummereerste9) - rijkregisternummereerste9VermenigvuldigdDoor97;
+
+            long checkdigit = 97 - module97;
+
+
+            string rijkregisternummereerste9Plus2 = "2" + rijkregisternummereerste9;
+
+            rijkregisternummereerste9GedeeldDoor97 = long.Parse(rijkregisternummereerste9Plus2) / 97;
+
+            rijkregisternummereerste9VermenigvuldigdDoor97 = rijkregisternummereerste9GedeeldDoor97 * 97;
+
+            module97 = long.Parse(rijkregisternummereerste9Plus2) - rijkregisternummereerste9VermenigvuldigdDoor97;
+
+            long checkdigit2000 = 97 - module97;
+
+
+            string checkdigitstring = "";
+            string checkdigitstring2000 = "";
+
+
+            if (checkdigit.ToString().Length == 1 || checkdigit2000.ToString().Length == 1)
             {
-                return Arts <(string rijksregisternummer, string naam, string voornaam, string rIZIV, string specialisatie, string[] afdelingen)>.Failure(errors); ;
-            }
 
-            return new Arts(rijksregisternummer, naam, voornaam, rIZIV, specialisatie, afdelingen);
-        }
+                if (checkdigit.ToString().Length == 1)
+                {
+                    checkdigitstring = "0" + checkdigit.ToString();
+                }
+             
+                if (checkdigit2000.ToString().Length == 1)
+                {
+                    checkdigitstring2000 = "0" + checkdigit2000.ToString();
+                }
+         
 
-
-        public bool IsOngeldigRIZIV( )
-        {
-            if (RIZIV.Length != 14)
-            {
-                return true;
+                if (checkdigitstring != rijksregisternummer.Substring(13, 2) && checkdigitstring2000 != rijksregisternummer.Substring(13, 2))
+                {
+                    errors.Add(Error.Create("Ongeldig rijksregisternummer."));
+                }
             }
             else
             {
-                return false;
+                if (checkdigit != long.Parse(rijksregisternummer.Substring(13, 2) ) && checkdigit2000 != long.Parse(rijksregisternummer.Substring(13, 2)))
+                {
+                    errors.Add(Error.Create("Ongeldig rijksregisternummer."));
+                }
+
+
+
+
+                if (rIZIV.Length != 14)
+                {
+                    errors.Add(Error.Create("RIZIV moet 11 nummers bevatten."));
+                }
+
+
+                if (errors.Any())
+                {
+                    return Result<Arts>.Failure(errors);
+                    //<(string rijksregisternummer, string naam, string voornaam, string rIZIV, string specialisatie, string[] afdelingen)>.Failure(errors); ;
+                }
+
+                return Result<Arts>.Success(new Arts(rijksregisternummer, naam, voornaam, rIZIV, specialisatie, afdelingen));
             }
         }
+       
+   
 
 
     }

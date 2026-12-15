@@ -3,16 +3,12 @@
   "WorkspaceRootPath": "C:\\Repos\\FinaleVersie_zorgcentrum\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DE636C97-9919-71A7-9BC2-3984DF9AAA41}|Zorgcentrum.Domein.sln\\Zorgcentrum.Domein.sln.csproj|c:\\repos\\finaleversie_zorgcentrum\\zorgcentrum.domein.sln\\arts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DE636C97-9919-71A7-9BC2-3984DF9AAA41}|Zorgcentrum.Domein.sln\\Zorgcentrum.Domein.sln.csproj|solutionrelative:zorgcentrum.domein.sln\\arts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{88E46DF8-7452-4C00-BB57-0E647E190FC6}|Zorgcentrum.domein.Test2\\Zorgcentrum.domein.Test2.csproj|c:\\repos\\finaleversie_zorgcentrum\\zorgcentrum.domein.test2\\artstest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{88E46DF8-7452-4C00-BB57-0E647E190FC6}|Zorgcentrum.domein.Test2\\Zorgcentrum.domein.Test2.csproj|solutionrelative:zorgcentrum.domein.test2\\artstest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{855079BE-CBC3-4E27-8169-7C712267DC8D}|Zorgcentrum.BuildingBlocks\\Zorgcentrum.BuildingBlocks.csproj|c:\\repos\\finaleversie_zorgcentrum\\zorgcentrum.buildingblocks\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{855079BE-CBC3-4E27-8169-7C712267DC8D}|Zorgcentrum.BuildingBlocks\\Zorgcentrum.BuildingBlocks.csproj|solutionrelative:zorgcentrum.buildingblocks\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DE636C97-9919-71A7-9BC2-3984DF9AAA41}|Zorgcentrum.Domein.sln\\Zorgcentrum.Domein.sln.csproj|c:\\repos\\finaleversie_zorgcentrum\\zorgcentrum.domein.sln\\arts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE636C97-9919-71A7-9BC2-3984DF9AAA41}|Zorgcentrum.Domein.sln\\Zorgcentrum.Domein.sln.csproj|solutionrelative:zorgcentrum.domein.sln\\arts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{899D3A81-7BC9-40FF-9BFC-40E7E205CA60}|Presentatie\\Presentatie.csproj|c:\\repos\\finaleversie_zorgcentrum\\presentatie\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -23,8 +19,20 @@
       "RelativeMoniker": "D:0:0:{855079BE-CBC3-4E27-8169-7C712267DC8D}|Zorgcentrum.BuildingBlocks\\Zorgcentrum.BuildingBlocks.csproj|solutionrelative:zorgcentrum.buildingblocks\\error.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{855079BE-CBC3-4E27-8169-7C712267DC8D}|Zorgcentrum.BuildingBlocks\\Zorgcentrum.BuildingBlocks.csproj|c:\\repos\\finaleversie_zorgcentrum\\zorgcentrum.buildingblocks\\zorgcentrum.buildingblocks.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{855079BE-CBC3-4E27-8169-7C712267DC8D}|Zorgcentrum.BuildingBlocks\\Zorgcentrum.BuildingBlocks.csproj|solutionrelative:zorgcentrum.buildingblocks\\zorgcentrum.buildingblocks.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{899D3A81-7BC9-40FF-9BFC-40E7E205CA60}|Presentatie\\Presentatie.csproj|c:\\repos\\finaleversie_zorgcentrum\\presentatie\\presentatie.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{899D3A81-7BC9-40FF-9BFC-40E7E205CA60}|Presentatie\\Presentatie.csproj|solutionrelative:presentatie\\presentatie.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{855079BE-CBC3-4E27-8169-7C712267DC8D}|Zorgcentrum.BuildingBlocks\\Zorgcentrum.BuildingBlocks.csproj|c:\\repos\\finaleversie_zorgcentrum\\zorgcentrum.buildingblocks\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{855079BE-CBC3-4E27-8169-7C712267DC8D}|Zorgcentrum.BuildingBlocks\\Zorgcentrum.BuildingBlocks.csproj|solutionrelative:zorgcentrum.buildingblocks\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A52749FA-4634-4E14-8C76-8E1CF1C382EC}|infrastructuur\\infrastructuur.csproj|c:\\repos\\finaleversie_zorgcentrum\\infrastructuur\\patienten.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
@@ -65,7 +73,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 1068,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -73,44 +81,59 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Arts.cs",
-              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.Domein.sln\\Arts.cs",
-              "RelativeDocumentMoniker": "Zorgcentrum.Domein.sln\\Arts.cs",
-              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.Domein.sln\\Arts.cs",
-              "RelativeToolTip": "Zorgcentrum.Domein.sln\\Arts.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAzwBcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-21T08:56:10.196Z",
+              "DocumentIndex": 4,
+              "Title": "Zorgcentrum.BuildingBlocks",
+              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.BuildingBlocks\\Zorgcentrum.BuildingBlocks.csproj",
+              "RelativeDocumentMoniker": "Zorgcentrum.BuildingBlocks\\Zorgcentrum.BuildingBlocks.csproj",
+              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.BuildingBlocks\\Zorgcentrum.BuildingBlocks.csproj",
+              "RelativeToolTip": "Zorgcentrum.BuildingBlocks\\Zorgcentrum.BuildingBlocks.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-12T11:57:03.213Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\App.xaml.cs",
+              "RelativeDocumentMoniker": "helloWP\\App.xaml.cs",
+              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\App.xaml.cs",
+              "RelativeToolTip": "helloWP\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T11:58:35.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "Result.cs",
               "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.BuildingBlocks\\Result.cs",
               "RelativeDocumentMoniker": "Zorgcentrum.BuildingBlocks\\Result.cs",
               "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.BuildingBlocks\\Result.cs",
               "RelativeToolTip": "Zorgcentrum.BuildingBlocks\\Result.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T10:42:46.535Z"
+              "WhenOpened": "2026-12-09T10:42:46.535Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "ArtsTest.cs",
               "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.domein.Test2\\ArtsTest.cs",
               "RelativeDocumentMoniker": "Zorgcentrum.domein.Test2\\ArtsTest.cs",
               "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.domein.Test2\\ArtsTest.cs",
               "RelativeToolTip": "Zorgcentrum.domein.Test2\\ArtsTest.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAGAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T12:29:36.572Z"
+              "WhenOpened": "2026-12-04T12:29:36.572Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "Error.cs",
               "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.BuildingBlocks\\Error.cs",
               "RelativeDocumentMoniker": "Zorgcentrum.BuildingBlocks\\Error.cs",
@@ -118,19 +141,34 @@
               "RelativeToolTip": "Zorgcentrum.BuildingBlocks\\Error.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T10:44:04.349Z"
+              "WhenOpened": "2026-12-09T10:44:04.349Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\Presentatie\\Program.cs",
               "RelativeDocumentMoniker": "Presentatie\\Program.cs",
               "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\Presentatie\\Program.cs",
               "RelativeToolTip": "Presentatie\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAwAAABaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T12:36:54.945Z"
+              "WhenOpened": "2026-11-17T12:36:54.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Arts.cs",
+              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.Domein.sln\\Arts.cs",
+              "RelativeDocumentMoniker": "Zorgcentrum.Domein.sln\\Arts.cs",
+              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.Domein.sln\\Arts.cs",
+              "RelativeToolTip": "Zorgcentrum.Domein.sln\\Arts.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T12:02:24.473Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -140,13 +178,14 @@
               "RelativeDocumentMoniker": "Presentatie\\Presentatie.csproj",
               "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\Presentatie\\Presentatie.csproj",
               "RelativeToolTip": "Presentatie\\Presentatie.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-04T08:55:16.867Z"
+              "WhenOpened": "2026-12-04T08:55:16.867Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "Patienten.csv",
               "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\infrastructuur\\Patienten.csv",
               "RelativeDocumentMoniker": "infrastructuur\\Patienten.csv",
@@ -158,7 +197,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 12,
               "Title": "Patient.cs",
               "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.Domein.sln\\Patient.cs",
               "RelativeDocumentMoniker": "Zorgcentrum.Domein.sln\\Patient.cs",
@@ -170,7 +209,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 13,
               "Title": "Artsen.csv",
               "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\infrastructuur\\Artsen.csv",
               "RelativeDocumentMoniker": "infrastructuur\\Artsen.csv",
@@ -182,7 +221,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 11,
               "Title": "ApplicationPatienten.cs",
               "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.ApplicationServices\\ApplicationPatienten.cs",
               "RelativeDocumentMoniker": "Zorgcentrum.ApplicationServices\\ApplicationPatienten.cs",
@@ -194,7 +233,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 10,
               "Title": "ApplicationAfspraken.cs",
               "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.ApplicationServices\\ApplicationAfspraken.cs",
               "RelativeDocumentMoniker": "Zorgcentrum.ApplicationServices\\ApplicationAfspraken.cs",
@@ -206,7 +245,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
               "Title": "ApplicationArtsen.cs",
               "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.ApplicationServices\\ApplicationArtsen.cs",
               "RelativeDocumentMoniker": "Zorgcentrum.ApplicationServices\\ApplicationArtsen.cs",
@@ -218,7 +257,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 14,
               "Title": "dbo.Artsen.sql",
               "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Zorgcentrum/True/SqlTable/dbo.Artsen.sql",
               "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Zorgcentrum/True/SqlTable/dbo.Artsen.sql",
@@ -227,7 +266,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 15,
               "Title": "Afspraken.csv",
               "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\infrastructuur\\Afspraken.csv",
               "RelativeDocumentMoniker": "infrastructuur\\Afspraken.csv",

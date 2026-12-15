@@ -44,3 +44,4 @@ C:\Repos\FinaleVersie_zorgcentrum\infrastructuur\obj\Debug\net10.0\refint\infras
 C:\Repos\FinaleVersie_zorgcentrum\infrastructuur\obj\Debug\net10.0\infrastructuur.pdb
 C:\Repos\FinaleVersie_zorgcentrum\infrastructuur\obj\Debug\net10.0\infrastructuur.genruntimeconfig.cache
 C:\Repos\FinaleVersie_zorgcentrum\infrastructuur\obj\Debug\net10.0\ref\infrastructuur.dll
+C:\Repos\FinaleVersie_zorgcentrum\infrastructuur\bin\Debug\net10.0\infrastructuur.runtimeconfig.dev.json

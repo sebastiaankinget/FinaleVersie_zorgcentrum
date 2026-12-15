@@ -15,6 +15,20 @@
           "Zorgcentrum.ApplicationServices.dll": {}
         }
       },
+      "NUnit/5.0.0": {
+        "runtime": {
+          "lib/net10.0/nunit.framework.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0",
+            "localPath": "nunit.framework.dll"
+          },
+          "lib/net10.0/nunit.framework.legacy.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0",
+            "localPath": "nunit.framework.legacy.dll"
+          }
+        }
+      },
       "runtime.native.System.Data.SqlClient.sni/4.4.0": {
         "dependencies": {
           "runtime.win-arm64.runtime.native.System.Data.SqlClient.sni": "4.4.0",
@@ -27,7 +41,8 @@
           "runtimes/win-arm64/native/sni.dll": {
             "rid": "win-arm64",
             "assetType": "native",
-            "fileVersion": "4.6.25512.1"
+            "fileVersion": "4.6.25512.1",
+            "localPath": "runtimes/win-arm64/native/sni.dll"
           }
         }
       },
@@ -36,7 +51,8 @@
           "runtimes/win-x64/native/sni.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "4.6.25512.1"
+            "fileVersion": "4.6.25512.1",
+            "localPath": "runtimes/win-x64/native/sni.dll"
           }
         }
       },
@@ -45,7 +61,8 @@
           "runtimes/win-x86/native/sni.dll": {
             "rid": "win-x86",
             "assetType": "native",
-            "fileVersion": "4.6.25512.1"
+            "fileVersion": "4.6.25512.1",
+            "localPath": "runtimes/win-x86/native/sni.dll"
           }
         }
       },
@@ -56,7 +73,8 @@
         "runtime": {
           "lib/net8.0/System.Data.SqlClient.dll": {
             "assemblyVersion": "4.6.1.6",
-            "fileVersion": "4.900.126.11103"
+            "fileVersion": "4.900.126.11103",
+            "localPath": "System.Data.SqlClient.dll"
           }
         },
         "runtimeTargets": {
@@ -64,13 +82,15 @@
             "rid": "unix",
             "assetType": "runtime",
             "assemblyVersion": "4.6.1.6",
-            "fileVersion": "4.900.126.11103"
+            "fileVersion": "4.900.126.11103",
+            "localPath": "runtimes/unix/lib/net8.0/System.Data.SqlClient.dll"
           },
           "runtimes/win/lib/net8.0/System.Data.SqlClient.dll": {
             "rid": "win",
             "assetType": "runtime",
             "assemblyVersion": "4.6.1.6",
-            "fileVersion": "4.900.126.11103"
+            "fileVersion": "4.900.126.11103",
+            "localPath": "runtimes/win/lib/net8.0/System.Data.SqlClient.dll"
           }
         }
       },
@@ -85,7 +105,19 @@
           }
         }
       },
+      "Zorgcentrum.BuildingBlocks/1.0.0": {
+        "runtime": {
+          "Zorgcentrum.BuildingBlocks.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
       "Zorgcentrum.Domein.sln/1.0.0": {
+        "dependencies": {
+          "NUnit": "5.0.0",
+          "Zorgcentrum.BuildingBlocks": "1.0.0"
+        },
         "runtime": {
           "Zorgcentrum.Domein.sln.dll": {
             "assemblyVersion": "1.0.0.0",
@@ -100,6 +132,13 @@
       "type": "project",
       "serviceable": false,
       "sha512": ""
+    },
+    "NUnit/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tW5Juazgh4CI4pXo5c9c2J9J4i9vwZMm/FJ+gRRe0plJHLCz7Ck/raPuE5q1xWmLAUwpao4Ht1Uy1uRN3Wo5sw==",
+      "path": "nunit/5.0.0",
+      "hashPath": "nunit.5.0.0.nupkg.sha512"
     },
     "runtime.native.System.Data.SqlClient.sni/4.4.0": {
       "type": "package",
@@ -137,6 +176,11 @@
       "hashPath": "system.data.sqlclient.4.9.1.nupkg.sha512"
     },
     "infrastructuur/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Zorgcentrum.BuildingBlocks/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

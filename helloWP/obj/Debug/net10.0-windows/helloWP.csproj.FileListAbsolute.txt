@@ -1,0 +1,10 @@
+C:\Repos\FinaleVersie_zorgcentrum\helloWP\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Repos\FinaleVersie_zorgcentrum\helloWP\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Repos\FinaleVersie_zorgcentrum\helloWP\obj\Debug\net10.0-windows\App.g.cs
+C:\Repos\FinaleVersie_zorgcentrum\helloWP\obj\Debug\net10.0-windows\helloWP_MarkupCompile.cache
+C:\Repos\FinaleVersie_zorgcentrum\helloWP\obj\Debug\net10.0-windows\helloWP.g.resources
+C:\Repos\FinaleVersie_zorgcentrum\helloWP\obj\Debug\net10.0-windows\helloWP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Repos\FinaleVersie_zorgcentrum\helloWP\obj\Debug\net10.0-windows\helloWP.AssemblyInfoInputs.cache
+C:\Repos\FinaleVersie_zorgcentrum\helloWP\obj\Debug\net10.0-windows\helloWP.AssemblyInfo.cs
+C:\Repos\FinaleVersie_zorgcentrum\helloWP\obj\Debug\net10.0-windows\helloWP.csproj.CoreCompileInputs.cache
+C:\Repos\FinaleVersie_zorgcentrum\helloWP\obj\Debug\net10.0-windows\helloWP.sourcelink.json
