@@ -103,3 +103,4 @@ C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.domein.Test2\bin\Debug\net10.0\nun
 C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.domein.Test2\bin\Debug\net10.0\nunit.framework.legacy.dll
 C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.domein.Test2\bin\Debug\net10.0\Zorgcentrum.BuildingBlocks.dll
 C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.domein.Test2\bin\Debug\net10.0\Zorgcentrum.BuildingBlocks.pdb
+C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.domein.Test2\bin\Debug\net10.0\Zorgcentrum.domein.Test2.runtimeconfig.dev.json

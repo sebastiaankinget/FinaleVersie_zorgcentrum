@@ -4,7 +4,11 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Xml.Linq;
+using Zorgcentrum.BuildingBlocks.Result;
 using Zorgcentrum.domein;
+using static System.Runtime.InteropServices.JavaScript.JSType;
+using Error = Zorgcentrum.BuildingBlocks.Result.Error;
+
 namespace Zorgcentrum.domein
 {
     public class Afspraak
@@ -112,9 +116,31 @@ namespace Zorgcentrum.domein
             Extra2 = extra2;
         }
 
+        
+        public static Result<Afspraak> Create(int afspraakid, string type, DateTime datuumtijdstart, int duurMin, string rijksregisterNrPatiënt, string rijksregisterNrArts,
+            string afdelingCode, string extra1, string extra2)
+        {
+
+            var errors = new List<Error>();
+
+
+            //Een Controle-afspraak verwijst verplicht naar exact één eerdere afspraak
+
+            if (errors.Any())
+            {
+                return Result<Afspraak>.Failure(errors);
+            }
+
+            return Result<Afspraak>.Success(new Afspraak(afspraakid, type, datuumtijdstart, duurMin, rijksregisterNrPatiënt, rijksregisterNrArts, afdelingCode, extra1, extra2));
+
+
+        }
 
 
 
-
+    }
+    public interface IAfsprakenRepository
+    {
+        Result<Afspraak> GetAfspraken();
     }
 }

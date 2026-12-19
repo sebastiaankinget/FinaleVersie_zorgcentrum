@@ -50,10 +50,12 @@ namespace Zorgcentrum.domein
             Specialisatie = specialisatie;
         }
 
-        // TODO: public static Arts Create(string rijksregisternummer, string naam, string voornaam, string rIZIV, string specialisatie, string[] afdelingen)
-        // ToDo: rIZIV => RIZIV? 
+     
         public static Result<Arts> Create(string rijksregisternummer, string naam, string voornaam, string rIZIV, string specialisatie, string[] afdelingen)
         {
+
+            //maak argument exception afdeling != null en geen duplicaten
+
             var errors = new List<Error>();
 
 
@@ -98,12 +100,12 @@ namespace Zorgcentrum.domein
                 {
                     checkdigitstring = "0" + checkdigit.ToString();
                 }
-             
+
                 if (checkdigit2000.ToString().Length == 1)
                 {
                     checkdigitstring2000 = "0" + checkdigit2000.ToString();
                 }
-         
+
 
                 if (checkdigitstring != rijksregisternummer.Substring(13, 2) && checkdigitstring2000 != rijksregisternummer.Substring(13, 2))
                 {
@@ -112,28 +114,61 @@ namespace Zorgcentrum.domein
             }
             else
             {
-                if (checkdigit != long.Parse(rijksregisternummer.Substring(13, 2) ) && checkdigit2000 != long.Parse(rijksregisternummer.Substring(13, 2)))
+                if (checkdigit != long.Parse(rijksregisternummer.Substring(13, 2)) && checkdigit2000 != long.Parse(rijksregisternummer.Substring(13, 2)))
                 {
                     errors.Add(Error.Create("Ongeldig rijksregisternummer."));
                 }
 
+            }
+
+            if (rijksregisternummer.Length != 15)
+            {
+                errors.Add(Error.Create("rijksregisternummer moet 11 nummers bevatten."));
+            }
+
+            if (long.Parse(rijksregisternummer.Substring(3,2)) > 12 || long.Parse(rijksregisternummer.Substring(3, 2)) < 1)
+            {
+                errors.Add(Error.Create("Ongeldige maand in rijksregisternummer."));
+            }
+
+            if(long.Parse(rijksregisternummer.Substring(6, 2)) > 31 || long.Parse(rijksregisternummer.Substring(6, 2)) < 1)
+            {
+                errors.Add(Error.Create("Ongeldige dag in rijksregisternummer."));
+            }
 
 
-
-                if (rIZIV.Length != 14)
+            if (rIZIV.Length != 14)
                 {
                     errors.Add(Error.Create("RIZIV moet 11 nummers bevatten."));
                 }
 
 
-                if (errors.Any())
+
+
+            if (afdelingen == null || afdelingen.Length == 0)
+            {
+                errors.Add(Error.Create("Afdelingen mogen niet leeg zijn."));
+            }
+
+            
+        string[] afdelingenstring = afdelingen.Cast<string>().ToArray();
+
+        string[] uniekeAfdelingen = afdelingenstring.Distinct().ToArray();
+
+
+        if (afdelingen.Length != uniekeAfdelingen.Length) { 
+errors.Add(Error.Create("iedere arts kan niet 2 keer dezelfde afdeling hebben"));
+        }
+     
+
+            if (errors.Any())
                 {
                     return Result<Arts>.Failure(errors);
                     //<(string rijksregisternummer, string naam, string voornaam, string rIZIV, string specialisatie, string[] afdelingen)>.Failure(errors); ;
                 }
 
                 return Result<Arts>.Success(new Arts(rijksregisternummer, naam, voornaam, rIZIV, specialisatie, afdelingen));
-            }
+            
         }
        
    

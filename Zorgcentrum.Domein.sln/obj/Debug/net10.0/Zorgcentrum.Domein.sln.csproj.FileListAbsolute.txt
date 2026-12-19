@@ -27,3 +27,9 @@ C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.Domein.sln\obj\Debug\net10.0\Zorgc
 C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.Domein.sln\obj\Debug\net10.0\Zorgcentrum.Domein.sln.csproj.AssemblyReference.cache
 C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.Domein.sln\bin\Debug\net10.0\Zorgcentrum.BuildingBlocks.dll
 C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.Domein.sln\bin\Debug\net10.0\Zorgcentrum.BuildingBlocks.pdb
+C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.Domein.sln\bin\Debug\net10.0\infrastructuur.deps.json
+C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.Domein.sln\bin\Debug\net10.0\infrastructuur.runtimeconfig.json
+C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.Domein.sln\bin\Debug\net10.0\infrastructuur.runtimeconfig.dev.json
+C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.Domein.sln\bin\Debug\net10.0\infrastructuur.exe
+C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.Domein.sln\bin\Debug\net10.0\infrastructuur.dll
+C:\Repos\FinaleVersie_zorgcentrum\Zorgcentrum.Domein.sln\bin\Debug\net10.0\infrastructuur.pdb

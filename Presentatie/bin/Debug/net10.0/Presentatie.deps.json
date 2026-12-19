@@ -9,7 +9,8 @@
       "Presentatie/1.0.0": {
         "dependencies": {
           "Zorgcentrum.ApplicationServices": "1.0.0",
-          "Zorgcentrum.Domein.sln": "1.0.0"
+          "Zorgcentrum.Domein.sln": "1.0.0",
+          "infrastructuur": "1.0.0"
         },
         "runtime": {
           "Presentatie.dll": {}
@@ -128,7 +129,8 @@
       "Zorgcentrum.Domein.sln/1.0.0": {
         "dependencies": {
           "NUnit": "5.0.0",
-          "Zorgcentrum.BuildingBlocks": "1.0.0"
+          "Zorgcentrum.BuildingBlocks": "1.0.0",
+          "infrastructuur": "1.0.0"
         },
         "runtime": {
           "Zorgcentrum.Domein.sln.dll": {

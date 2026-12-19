@@ -25,7 +25,7 @@ namespace Zorgcentrum.ApplicationServices
 
                 Console.Write($"{persoon.Rijksregisternummer} - {persoon.Naam} - {persoon.Voornaam} - " +
                          $"- ");
-                Program.DatabaseActions.InsertPatient(persoon.Rijksregisternummer, persoon.Naam, persoon.Voornaam);
+                infrastructuur.infrastructuur.DatabaseActions.InsertPatient(persoon.Rijksregisternummer, persoon.Naam, persoon.Voornaam);
 
              
 
@@ -35,7 +35,7 @@ namespace Zorgcentrum.ApplicationServices
                 {
                     Console.Write(afdeling); Console.Write(" ");
                     string afdelingAsString = afdeling.ToString();
-                    Program.DatabaseActions.InsertAfdelingenVoorPatient(persoon.Rijksregisternummer, afdelingAsString);
+                    infrastructuur.infrastructuur.DatabaseActions.InsertAfdelingenVoorPatient(persoon.Rijksregisternummer, afdelingAsString);
                     
                 }
                 Console.WriteLine();

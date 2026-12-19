@@ -7,8 +7,8 @@ using System.Data;
 namespace Zorgcentrum.infrastructuur
 {
 
-  
-    public class Program
+ 
+    public class infrastructuur
     {
         public void test()
         {
@@ -24,6 +24,7 @@ namespace Zorgcentrum.infrastructuur
             dbActions.PrintPatientsTable();
             dbActions.PrintArtsenTable();
             dbActions.PrintAfsprakenTable();
+
             // Insert-acties
         }
 
@@ -109,6 +110,10 @@ namespace Zorgcentrum.infrastructuur
                             while (reader.Read())
                             {
                                 Console.WriteLine($"{reader["AfspraakId"]}\t{reader["Type"]}\t{reader["DatumTijdStart"]}\t{reader["DuurMin"]}\t{reader["rijksregisterNrPatiënt"]}\t{reader["rijksregisterNrArts"]}\t{reader["AfdelingsCode"]}\t{reader["extra1"]}\t{reader["extra2"]}");
+                           
+                 
+
+
                             }
                         }
                         else
@@ -118,7 +123,36 @@ namespace Zorgcentrum.infrastructuur
                     }
                 }
             }
+            // GetAfspraken
+            public static string GetAfspraken()
+            {
+                const string queryString = "SELECT AfspraakId, Type, DatumTijdStart, DuurMin, rijksregisterNrPatiënt, rijksregisterNrArts, AfdelingsCode, extra1, extra2 FROM dbo.Afspraken;";
+                string defConnectionString = @"Data Source=(localdb)\MSSQLLocalDB; Initial Catalog=Zorgcentrum; Integrated Security=True";
 
+                var afspraken = new List<SqlDataReader>();
+                using (SqlConnection connection = new SqlConnection(defConnectionString))
+                using (SqlCommand command = new SqlCommand(queryString, connection))
+                {
+                    connection.Open();
+
+                 
+                    using (SqlDataReader reader = command.ExecuteReader())
+                    {
+
+                        
+                        if (reader.HasRows)
+                        {
+                            while (reader.Read())
+                            {
+                        
+
+                            }
+                        }
+
+                        return reader.ToString();
+                    }
+                    }
+            }
             public static void InsertPatient(string Rijksregisternummer, string Voornaam, string Naam)
             {
                 const string insertSql = "INSERT INTO dbo.Patienten (Rijksregisternummer, Voornaam, Naam) VALUES (@Rijksregisternummer, @Voornaam, @Naam);";
@@ -302,5 +336,10 @@ namespace Zorgcentrum.infrastructuur
                 }
             }
         }
+     /*   public class IAfsprakenRepository
+        {
+            List<Afspraak> GetAfspraken();
+        }
+     */
     }
 }

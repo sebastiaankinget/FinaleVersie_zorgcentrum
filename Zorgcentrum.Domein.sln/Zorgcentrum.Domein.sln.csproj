@@ -12,6 +12,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\infrastructuur\infrastructuur.csproj" />
     <ProjectReference Include="..\Zorgcentrum.BuildingBlocks\Zorgcentrum.BuildingBlocks.csproj" />
   </ItemGroup>
 

@@ -40,7 +40,7 @@ namespace Zorgcentrum.ApplicationServices
                 foreach (var afdeling in persoon.Afdelingen)
                 {
                     string afdelingAsString = afdeling.ToString();
-                    Program.DatabaseActions.InsertAfdelingenVoorPatient(persoon.Rijksregisternummer, afdelingAsString);
+                    infrastructuur.infrastructuur.DatabaseActions.InsertAfdelingenVoorPatient(persoon.Rijksregisternummer, afdelingAsString);
 
                     Console.Write(afdeling);
 
