@@ -12,7 +12,7 @@
     <File Path="../OpdrachtZorgcentrum/source/repos/wpf/Zorgcentrum/infrastructuur/create_Afdelingen.sql" />
     <File Path="../OpdrachtZorgcentrum/source/repos/wpf/Zorgcentrum/infrastructuur/create_Afspraken.sql" />
     <File Path="../OpdrachtZorgcentrum/source/repos/wpf/Zorgcentrum/infrastructuur/create_Artsen.sql" />
-    <File Path="../OpdrachtZorgcentrum/source/repos/wpf/Zorgcentrum/infrastructuur/create_Patiënten.sql" />
+    <File Path="../OpdrachtZorgcentrum/source/repos/wpf/Zorgcentrum/infrastructuur/create_Patienten.sql" />
     <File Path="create_TypeAfspraak.sql" />
     <Project Path="infrastructuur/infrastructuur.csproj" Id="a52749fa-4634-4e14-8c76-8e1cf1c382ec" />
   </Folder>
