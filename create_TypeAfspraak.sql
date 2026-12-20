@@ -1,10 +1,9 @@
 CREATE TABLE [dbo].[TypeAfspraak] (
-    [TypeId] INT NOT NULL PRIMARY KEY,
-	[Type] VARCHAR(50) NULL,
+    [Type] VARCHAR(50) NOT NULL  PRIMARY KEY,
 
 	[DuurMin] INT NULL
  );
 
- Insert into [dbo].[TypeAfspraak] ([TypeId], [Type], [DuurMin]) values (1, 'CONSULTATIE', 10);
- Insert into [dbo].[TypeAfspraak] ([TypeId], [Type], [DuurMin]) values (2, 'OPERATIE', 30);
- Insert into [dbo].[TypeAfspraak] ([TypeId], [Type], [DuurMin]) values (3, 'CONTROLE', null);
+ Insert into [dbo].[TypeAfspraak] ([Type], [DuurMin]) values ('CONSULTATIE', 10);
+ Insert into [dbo].[TypeAfspraak] ([Type], [DuurMin]) values ('OPERATIE', 30);
+ Insert into [dbo].[TypeAfspraak] ([Type], [DuurMin]) values ('CONTROLE', null);

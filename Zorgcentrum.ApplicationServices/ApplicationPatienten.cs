@@ -23,19 +23,18 @@ namespace Zorgcentrum.ApplicationServices
             foreach (var persoon in patiënten)
             {
 
-                Console.Write($"{persoon.Rijksregisternummer} - {persoon.Naam} - {persoon.Voornaam} - " +
-                         $"- ");
                 infrastructuur.infrastructuur.DatabaseActions.InsertPatient(persoon.Rijksregisternummer, persoon.Naam, persoon.Voornaam);
 
-             
+                Console.Write($"{persoon.Rijksregisternummer} - {persoon.Naam} - {persoon.Voornaam} - " +
+                         $"- ");
 
-                
+
                 foreach (var afdeling in persoon.Afdelingen)
 
                 {
                     Console.Write(afdeling); Console.Write(" ");
                     string afdelingAsString = afdeling.ToString();
-                    infrastructuur.infrastructuur.DatabaseActions.InsertAfdelingenVoorPatient(persoon.Rijksregisternummer, afdelingAsString);
+                    infrastructuur.infrastructuur.DatabaseActions.InsertAfdelingenVoorPatient(persoon.Rijksregisternummer   , afdelingAsString);
                     
                 }
                 Console.WriteLine();
@@ -56,22 +55,27 @@ namespace Zorgcentrum.ApplicationServices
                     bool isHeader = true;
                     while (!reader.EndOfStream)
                     {
+
+                       
                         var line = reader.ReadLine();
 
+                        if (line != "RijksregisterNr;Naam;Voornaam;Afdelingen")
+                        {
 
 
 
-                        var values = line.Split(';');
+                            var values = line.Split(';');
 
 
 
+                            result.Add(new Patient(
+                                values[0], // rijksregisternummer
+                                values[1], // naam
+                                values[2], // voornaam
+                                values[3].Trim('{').Trim('}').Split(',').ToArray()   // afdelingen (empty array as placeholder)
 
-                        result.Add(new Patient(
-                            values[0], // rijksregisternummer
-                            values[1], // naam
-                            values[2], // voornaam
-                            values[3].Split(',').ToArray()   // afdelingen (empty array as placeholder)
                         ));
+                        }
                     }
                 }
 

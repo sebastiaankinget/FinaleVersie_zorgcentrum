@@ -43,13 +43,13 @@ namespace Zorgcentrum.domein
             }
         }
 
-        private string _rijksregisterNrPatiënt;
+        private string _rijksregisterNrPatient;
 
-        public string RijksregisterNrPatiënt
+        public string RijksregisterNrPatient
         {
-            get => _rijksregisterNrPatiënt; init
+            get => _rijksregisterNrPatient; init
             {
-                _rijksregisterNrPatiënt = value;
+                _rijksregisterNrPatient = value;
             }
         }
         private string _rijksregisterNrArts;
@@ -101,14 +101,14 @@ namespace Zorgcentrum.domein
         }
 
 
-        public Afspraak(int afspraakid, string type, DateTime datuumtijdstart, int duurMin, string rijksregisterNrPatiënt, string rijksregisterNrArts,
+        public Afspraak(int afspraakid, string type, DateTime datuumtijdstart, int duurMin, string rijksregisterNrPatient, string rijksregisterNrArts,
             string afdelingCode, string extra1, string extra2)
         {
             Afspraakid = afspraakid;
             Type = type;
             Datuumtijdstart = datuumtijdstart;
             DuurMin = duurMin;
-            RijksregisterNrPatiënt = rijksregisterNrPatiënt;
+            RijksregisterNrPatient = rijksregisterNrPatient;
             RijksregisterNrArts = rijksregisterNrArts;
             AfdelingCode = afdelingCode;
             Extra1 = extra1;
@@ -117,7 +117,7 @@ namespace Zorgcentrum.domein
         }
 
         
-        public static Result<Afspraak> Create(int afspraakid, string type, DateTime datuumtijdstart, int duurMin, string rijksregisterNrPatiënt, string rijksregisterNrArts,
+        public static Result<Afspraak> Create(int afspraakid, string type, DateTime datuumtijdstart, int duurMin, string rijksregisterNrPatient, string rijksregisterNrArts,
             string afdelingCode, string extra1, string extra2)
         {
 
@@ -131,7 +131,7 @@ namespace Zorgcentrum.domein
                 return Result<Afspraak>.Failure(errors);
             }
 
-            return Result<Afspraak>.Success(new Afspraak(afspraakid, type, datuumtijdstart, duurMin, rijksregisterNrPatiënt, rijksregisterNrArts, afdelingCode, extra1, extra2));
+            return Result<Afspraak>.Success(new Afspraak(afspraakid, type, datuumtijdstart, duurMin, rijksregisterNrPatient, rijksregisterNrArts, afdelingCode, extra1, extra2));
 
 
         }

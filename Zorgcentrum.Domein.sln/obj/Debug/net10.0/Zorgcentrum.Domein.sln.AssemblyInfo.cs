@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Zorgcentrum.Domein.sln")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b22a361c14645229dc2bf2e62005d59b96ad8ca5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+38c1c39a306ba6b5d8e775f2b37d3c79c288a848")]
 [assembly: System.Reflection.AssemblyProductAttribute("Zorgcentrum.Domein.sln")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Zorgcentrum.Domein.sln")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

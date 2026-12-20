@@ -21,14 +21,11 @@ namespace Zorgcentrum.ApplicationServices
             {
 
                 infrastructuur.infrastructuur.DatabaseActions.InsertAfspraak(afspraak.Afspraakid, afspraak.Type, afspraak.Datuumtijdstart, afspraak.DuurMin, 
-                    afspraak.RijksregisterNrPatiënt, afspraak.RijksregisterNrArts, afspraak.AfdelingCode, afspraak.Extra1, afspraak.Extra2);
+                    afspraak.RijksregisterNrPatient, afspraak.RijksregisterNrArts, afspraak.AfdelingCode, afspraak.Extra1, afspraak.Extra2);
 
 
                 Console.WriteLine($"{afspraak.Afspraakid} - {afspraak.Type} - {afspraak.Datuumtijdstart} - " +
-                        $"{afspraak.DuurMin} - {afspraak.RijksregisterNrPatiënt} - {afspraak.RijksregisterNrArts} - {afspraak.AfdelingCode} - {afspraak.Extra1} - {afspraak.Extra2}");
-
-
-
+                        $"{afspraak.DuurMin} - {afspraak.RijksregisterNrPatient} - {afspraak.RijksregisterNrArts} - {afspraak.AfdelingCode} - {afspraak.Extra1} - {afspraak.Extra2}");
 
 
             }
@@ -60,6 +57,24 @@ namespace Zorgcentrum.ApplicationServices
                         // Split by comma (basic CSV parsing)
                         var values = line.Split(';');
 
+                        int typeid;
+
+                        string typesoort;
+
+                        if (values[1] == "CONSULTATIE")
+                        {
+                            typeid = 1;
+                        }
+                        else
+                            if (values[1] == "OPERATIE")
+                            {
+                                typeid = 2;
+                            }
+                            else {
+                                typeid = 3;
+                            }
+
+                       
 
                         // Map to class with validation
                         if (values.Length < 8)
@@ -69,7 +84,7 @@ namespace Zorgcentrum.ApplicationServices
                              values[1], // Type
                              DateTime.Parse(values[2]), // Datuumtijdstart
                              int.Parse(values[3]), // DuurMin
-                             values[4], // RijksregisterNrPatiënt
+                             values[4], // RijksregisterNrPatient
                              values[5], // RijksregisterNrArts
                              values[6],// AfdelingCode
                                 null,
@@ -82,10 +97,10 @@ namespace Zorgcentrum.ApplicationServices
                         {
                             result.Add(new Afspraak(
                              int.Parse(values[0]), // Afspraakid
-                             values[1], // Type
+                             values[1], // Type: CONSULTATIE, OPERATIE, CONTROLE
                              DateTime.Parse(values[2]), // Datuumtijdstart
                              int.Parse(values[3]), // DuurMin
-                             values[4], // RijksregisterNrPatiënt
+                             values[4], // RijksregisterNrPatient
                              values[5], // RijksregisterNrArts
                              values[6],// AfdelingCode
                              values[7],// Extra1
@@ -101,7 +116,7 @@ namespace Zorgcentrum.ApplicationServices
                                     values[1], // Type
                                     DateTime.Parse(values[2]), // Datuumtijdstart
                                     int.Parse(values[3]), // DuurMin
-                                    values[4], // RijksregisterNrPatiënt
+                                    values[4], // RijksregisterNrPatient
                                     values[5], // RijksregisterNrArts
                                     values[6], // AfdelingCode
                                     values[7], // Extra1

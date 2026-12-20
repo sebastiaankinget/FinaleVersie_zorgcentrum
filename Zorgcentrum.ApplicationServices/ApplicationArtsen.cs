@@ -21,26 +21,14 @@ namespace Zorgcentrum.ApplicationServices
             foreach (var persoon in artsen)
             {
 
-                // Console.Write($"{persoon.Rijksregisternummer} - {persoon.Naam} - {persoon.Voornaam} -  {persoon.RIZIV} - {persoon.Specialisatie} - " +
-             //            $"- ");
-                //   Program.DatabaseActions.InsertArts(persoon.Rijksregisternummer, persoon.Naam, persoon.Voornaam, persoon.RIZIV, persoon.Specialisatie);
 
-      /*          if (persoon.RIZIV.Replace(".", "").Replace("-", "").Length != 15)
-                {
+                infrastructuur.infrastructuur.DatabaseActions.InsertArts(persoon.Rijksregisternummer, persoon.Naam, persoon.Voornaam, persoon.RIZIV, persoon.Specialisatie);
 
-
-                    artsenmetfoutRIZIV.Add(persoon);
-
-                }
-
-                */
-
-            //    Console.Write($"{persoon.Rijksregisternummer} - {persoon.Naam} - {persoon.Voornaam} - " +
-               //         $"{persoon.RIZIV} - {persoon.Specialisatie} - ");
+                          
                 foreach (var afdeling in persoon.Afdelingen)
                 {
                     string afdelingAsString = afdeling.ToString();
-                    infrastructuur.infrastructuur.DatabaseActions.InsertAfdelingenVoorPatient(persoon.Rijksregisternummer, afdelingAsString);
+                    infrastructuur.infrastructuur.DatabaseActions.InsertAfdelingenVoorArts(persoon.Rijksregisternummer, afdelingAsString);
 
                     Console.Write(afdeling);
 
@@ -52,17 +40,6 @@ namespace Zorgcentrum.ApplicationServices
             }
 
 
-            /*
-
-            Console.WriteLine("--------------------------------------------------");
-            Console.WriteLine("Artsen met een ongeldige RIZIV:");
-            foreach (var arts in artsenmetfoutRIZIV)
-            {
-                Console.WriteLine($"{arts.Rijksregisternummer} - {arts.Naam} - {arts.Voornaam} - " +
-                    $"{arts.RIZIV} - {arts.Specialisatie} -   {arts.Afdelingen}");
-            }
-
-            */
             static List<Arts> LoadCsvArtsen(string path)
             {
                 var result = new List<Arts>();
@@ -100,8 +77,8 @@ namespace Zorgcentrum.ApplicationServices
                             values[1], // naam
                             values[2],
                              values[3],
-                              values[4],
-                            values[5].Split('|').ToArray()
+                              values[4].Trim('{').Trim('}'),
+                            values[5].Trim('{' ,'}').Split('|').ToArray()
                         ));
                     }
                 }

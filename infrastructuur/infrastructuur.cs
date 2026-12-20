@@ -153,9 +153,9 @@ namespace Zorgcentrum.infrastructuur
                     }
                     }
             }
-            public static void InsertPatient(string Rijksregisternummer, string Voornaam, string Naam)
+            public static void InsertPatient(string rijksregisternummer, string Voornaam, string Naam)
             {
-                const string insertSql = "INSERT INTO dbo.Patienten (Rijksregisternummer, Voornaam, Naam) VALUES (@Rijksregisternummer, @Voornaam, @Naam);";
+                const string insertSql = "INSERT INTO dbo.Patienten (rijksregisternummer, Voornaam, Naam) VALUES (@rijksregisternummer, @Voornaam, @Naam);";
                 
                 string defConnectionString = @"Data Source=(localdb)\MSSQLLocalDB; Initial Catalog=Zorgcentrum; Integrated Security=True";
 
@@ -164,7 +164,7 @@ namespace Zorgcentrum.infrastructuur
                     connection.Open();
                     using (SqlCommand insertCommand = new SqlCommand(insertSql, connection))
                     {
-                        insertCommand.Parameters.Add("@Rijksregisternummer", SqlDbType.VarChar).Value = Rijksregisternummer;
+                        insertCommand.Parameters.Add("@rijksregisternummer", SqlDbType.VarChar).Value = rijksregisternummer;
                         insertCommand.Parameters.Add("@Voornaam", SqlDbType.VarChar).Value = Voornaam;
                         insertCommand.Parameters.Add("@Naam", SqlDbType.VarChar).Value = Naam;
 
@@ -229,7 +229,7 @@ namespace Zorgcentrum.infrastructuur
                     using (SqlCommand insertCommand = new SqlCommand(insertSql, connection))
                     {
                         insertCommand.Parameters.Add("@Rijksregisternummer", SqlDbType.VarChar).Value = Rijksregisternummer;
-                        insertCommand.Parameters.Add("@AfdelingCode", SqlDbType.VarChar).Value = AfdelingCode;
+                        insertCommand.Parameters.Add("@AfdelingCode", SqlDbType.VarChar).Value = AfdelingCode.Trim('{').Trim('}');
 
                         insertCommand.ExecuteNonQuery();
                         Console.WriteLine($"Afdeling {AfdelingCode} voor Arts {Rijksregisternummer} toegevoegd.");
@@ -237,27 +237,29 @@ namespace Zorgcentrum.infrastructuur
                 }
             }
 
-            public static void InsertAfspraak(int AfspraakId, string Type, DateTime DatumTijdStart, int DuurMin, string rijksregisterNrPatiënt, string rijksregisterNrArts, string AfdelingsCode, string extra1, string extra2)
+            public static void InsertAfspraak(int AfspraakId, string Type, DateTime DatumTijdStart, int DuurMin, string rijksregisterNrPatient, string rijksregisterNrArts, string AfdelingsCode, string extra1, string extra2)
             {
                 const string insertSql = @"INSERT INTO dbo.Afspraken
-                                      (AfspraakId, Type, DatumTijdStart, DuurMin, rijksregisterNrPatiënt, rijksregisterNrArts, AfdelingsCode, extra1, extra2)
+                                      (AfspraakId, Type, DatumTijdStart, DuurMin, RijksregisterNummerPatient, RijksregisterNummerArts, AfdelingsCode, extra1, extra2)
                                       VALUES
-                                      (@AfspraakId, @Type, @DatumTijdStart, @DuurMin, @rijksregisterNrPatiënt, @rijksregisterNrArts, @AfdelingsCode, @extra1, @extra2);";
+                                      (@AfspraakId, @Type, @DatumTijdStart, @DuurMin, @RijksregisterNrPatient, @RijksregisterNrArts, @AfdelingsCode, @extra1, @extra2);";
                 string defConnectionString = @"Data Source=(localdb)\MSSQLLocalDB; Initial Catalog=Zorgcentrum; Integrated Security=True";
                 using (SqlConnection connection = new SqlConnection(defConnectionString))
                 {
                     connection.Open();
+                    Console.WriteLine($"Afspraak voor {DatumTijdStart} toegevoegd.");
                     using (SqlCommand insertCommand = new SqlCommand(insertSql, connection))
                     {
                         insertCommand.Parameters.Add("@AfspraakId", SqlDbType.Int).Value = AfspraakId;
                         insertCommand.Parameters.Add("@Type", SqlDbType.VarChar).Value = Type;
                         insertCommand.Parameters.Add("@DatumTijdStart", SqlDbType.DateTime).Value = DatumTijdStart;
                         insertCommand.Parameters.Add("@DuurMin", SqlDbType.Int).Value = DuurMin;
-                        insertCommand.Parameters.Add("@rijksregisterNrPatiënt", SqlDbType.VarChar).Value = rijksregisterNrPatiënt;
-                        insertCommand.Parameters.Add("@rijksregisterNrArts", SqlDbType.VarChar).Value = rijksregisterNrArts;
+                        insertCommand.Parameters.Add("@RijksregisterNrPatient", SqlDbType.VarChar).Value = rijksregisterNrPatient;
+                        insertCommand.Parameters.Add("@RijksregisterNrArts", SqlDbType.VarChar).Value = rijksregisterNrArts;
                         insertCommand.Parameters.Add("@AfdelingsCode", SqlDbType.VarChar).Value = AfdelingsCode;
                         insertCommand.Parameters.Add("@extra1", SqlDbType.VarChar).Value = extra1 ?? (object)DBNull.Value;
                         insertCommand.Parameters.Add("@extra2", SqlDbType.VarChar).Value = extra2 ?? (object)DBNull.Value;
+                        //Console.WriteLine(insertCommand.CommandText);
 
                         insertCommand.ExecuteNonQuery();
                         Console.WriteLine($"Afspraak voor {DatumTijdStart} toegevoegd.");
