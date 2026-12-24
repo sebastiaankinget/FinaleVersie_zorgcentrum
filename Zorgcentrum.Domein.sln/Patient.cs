@@ -11,6 +11,27 @@ namespace Zorgcentrum.domein
 {
     public class Patient : Persoon
     {
+        public interface IPatientRepositoryReadOnly
+        {
+            // Read operaties
+            Patient? GetById(string rijksregisternummer);
+
+            IReadOnlyCollection<Patient> GetAll();
+        }
+
+        public interface IPatientRepository : IPatientRepositoryReadOnly
+        {
+            // CRUD operaties
+            void InsertPatient(Patient patient);
+
+            void InsertAfdelingenVoorPatient(string rijksregisternummer, string afdelingCode);
+
+            void UpdatePatient(Patient patient);
+            
+            void DeletePatient(string rijksregisternummer);
+
+            void DeleteAfdelingenVoorPatient(string rijksregisternummer, string afdelingCode);
+        }
         private string[] _afdelingen;
 
         public Array Afdelingen

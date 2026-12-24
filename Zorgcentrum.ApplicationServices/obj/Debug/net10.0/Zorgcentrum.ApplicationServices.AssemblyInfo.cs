@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Zorgcentrum.ApplicationServices")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+38c1c39a306ba6b5d8e775f2b37d3c79c288a848")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+03a6142015f85a371f93adf8a8ccd4619dfbd6b1")]
 [assembly: System.Reflection.AssemblyProductAttribute("Zorgcentrum.ApplicationServices")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Zorgcentrum.ApplicationServices")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

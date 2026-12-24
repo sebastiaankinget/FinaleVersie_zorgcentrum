@@ -157,7 +157,7 @@ namespace Zorgcentrum.domein
 
 
         if (afdelingen.Length != uniekeAfdelingen.Length) { 
-errors.Add(Error.Create("iedere arts kan niet 2 keer dezelfde afdeling hebben"));
+                errors.Add(Error.Create("iedere arts kan niet 2 keer dezelfde afdeling hebben"));
         }
      
 

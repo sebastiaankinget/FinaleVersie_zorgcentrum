@@ -1,6 +1,8 @@
 ﻿using System;
 using System.Data;
- using System.Data.SqlClient;
+//using System.Data.SqlClient;
+using Microsoft.Data.SqlClient;
+
 
 
 
@@ -10,6 +12,7 @@ namespace Zorgcentrum.infrastructuur
  
     public class infrastructuur
     {
+
         public void test()
         {
             Console.WriteLine("test");
@@ -164,7 +167,7 @@ namespace Zorgcentrum.infrastructuur
                     connection.Open();
                     using (SqlCommand insertCommand = new SqlCommand(insertSql, connection))
                     {
-                        insertCommand.Parameters.Add("@rijksregisternummer", SqlDbType.VarChar).Value = rijksregisternummer;
+                        insertCommand.Parameters.Add("@rijksregist ernummer", SqlDbType.VarChar).Value = rijksregisternummer;
                         insertCommand.Parameters.Add("@Voornaam", SqlDbType.VarChar).Value = Voornaam;
                         insertCommand.Parameters.Add("@Naam", SqlDbType.VarChar).Value = Naam;
 
@@ -344,4 +347,5 @@ namespace Zorgcentrum.infrastructuur
         }
      */
     }
+    
 }
