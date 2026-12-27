@@ -2,25 +2,64 @@
 //using System.Data.SqlClient;
 using Microsoft.Data.SqlClient;
 using Zorgcentrum.domein;
-
+/*
 namespace infrastructuur
 {
     public interface IPatientRepository
     {
+        Patient? GetByRijksregisternummer(string rijksregisternummer);
     }
     public class PatientRepository : IPatientRepository
     {
         private string _connectionString;
 
-            public IReadOnlyCollection<Patient> GetAll()
-            {
-                throw new NotImplementedException();
-            }
-
-        public Patient? GetById(string rijksregisternummer)
+        public IReadOnlyCollection<Patient> GetAll()
         {
             throw new NotImplementedException();
         }
+
+     public Patient? GetByRijksregisternummer(string rijksregisternummer)
+        {
+            try
+            {
+                using SqlConnection connection = new(_connectionString);
+
+                const string sql = @"
+                SELECT  p.Rijksregisternummer,
+                        p.Voornaam,
+                        p.Naam,
+                        p.Afdelingen
+
+                FROM Patienten p
+                LEFT JOIN AfdelingenVoorPatient ap
+                    ON p.rijksregisternummer = ap.Rijksregisternummer
+                WHERE p.Rijksregisternummer = @Rijksregisternummer";
+
+                using SqlCommand command = new(sql, connection);
+
+                command.Parameters.AddWithValue("@Rijksregisternummer", rijksregisternummer);
+
+                connection.Open();
+
+                using SqlDataReader reader = command.ExecuteReader();
+
+                if (!reader.Read())
+                    return null;
+
+                return MapPatient(reader);
+            } 
+            catch (Exception ex)
+            {
+                throw new ArgumentException(
+                    "Fout bij ophalen van patient.",
+                    ex);
+            }
+        }
+
+
+
+
+    
 
         public void InsertPatient(string rijksregisternummer, string Voornaam, string Naam)
         {
@@ -171,4 +210,4 @@ namespace infrastructuur
             }
         }
     }
-}
+}*/

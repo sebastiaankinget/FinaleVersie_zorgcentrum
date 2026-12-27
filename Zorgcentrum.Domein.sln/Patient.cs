@@ -14,7 +14,7 @@ namespace Zorgcentrum.domein
         public interface IPatientRepositoryReadOnly
         {
             // Read operaties
-            Patient? GetById(string rijksregisternummer);
+            Patient? GetByRijksregisternummer(string rijksregisternummer);
 
             IReadOnlyCollection<Patient> GetAll();
         }
@@ -22,7 +22,7 @@ namespace Zorgcentrum.domein
         public interface IPatientRepository : IPatientRepositoryReadOnly
         {
             // CRUD operaties
-            void InsertPatient(Patient patient);
+            void InsertPatient(string rijksregisternummer, string voornaam, string naam);
 
             void InsertAfdelingenVoorPatient(string rijksregisternummer, string afdelingCode);
 
@@ -31,6 +31,8 @@ namespace Zorgcentrum.domein
             void DeletePatient(string rijksregisternummer);
 
             void DeleteAfdelingenVoorPatient(string rijksregisternummer, string afdelingCode);
+
+            void PrintPatienten(Patient patient);
         }
         private string[] _afdelingen;
 

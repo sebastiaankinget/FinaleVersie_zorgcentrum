@@ -1,9 +1,22 @@
-﻿<Application x:Class="helloWP.App"
+﻿
+    
+    
+    <Application x:Class="helloWP.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:local="clr-namespace:helloWP"
+             xmlns:views="clr-namespace:helloWP.Views"
+             xmlns:viewmodels="clr-namespace:helloWP.ViewModels"
              StartupUri="MainWindow.xaml">
     <Application.Resources>
-         
+        <DataTemplate DataType="{x:Type viewmodels:ReadOnlyViewModel}">
+            <views:Read_OnlyView />
+        </DataTemplate>
+    
+    
+        <DataTemplate DataType="{x:Type viewmodels:AdminViewModel}">
+            <views:AdminView />
+        </DataTemplate>
+
     </Application.Resources>
 </Application>

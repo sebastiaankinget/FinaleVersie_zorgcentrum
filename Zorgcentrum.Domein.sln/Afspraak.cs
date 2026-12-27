@@ -7,12 +7,36 @@ using System.Xml.Linq;
 using Zorgcentrum.BuildingBlocks.Result;
 using Zorgcentrum.domein;
 using static System.Runtime.InteropServices.JavaScript.JSType;
+using static Zorgcentrum.domein.Patient;
 using Error = Zorgcentrum.BuildingBlocks.Result.Error;
 
 namespace Zorgcentrum.domein
 {
     public class Afspraak
     {
+
+        public interface IAfspraakRepositoryReadOnly
+        {
+            // Read operaties
+            Afspraak? GetById(int afspraakid);
+
+            IReadOnlyCollection<Afspraak> GetAll();
+        }
+
+
+        public interface IAfspraakRepository : IAfspraakRepositoryReadOnly
+        {
+            // CRUD operaties
+            void InsertAfspraak(int afspraakid, string type, DateTime datuumtijdstart, int duurMin, string rijksregisterNrPatient, string rijksregisterNrArts,
+                string afdelingCode, string extra1, string extra2);
+
+            void UpdateAfspraak(Afspraak afspraak);
+
+            void DeleteAfspraak(int afspraakid);
+
+
+            void PrintAfspraak(Afspraak afspraak);
+        }
         private int _afspraakid;
 
         public int Afspraakid

@@ -1,21 +1,33 @@
 ﻿using System;
+using System.Collections.ObjectModel;
 using System.Windows;
 using System.Windows.Input;
 
+using helloWP.ViewModels;
 
-namespace WpfTutorialSamples.XAML
+namespace ZorgcentrumWpf
 {
-    public partial class EventsSample : Window
+    public partial class MainWindow : Window
     {
-        public EventsSample()
+        public MainWindow()
         {
-            InitializeComponent();
-            
+            InitializeComponent(); // Now recognized if other issues are fixed  
+
+            DataContext = new MainViewModel();
+        }
+    
+
+
+      private void readOnlyButton_Click(object sender, RoutedEventArgs e)
+        {
+
         }
 
-        private void HelloWorldButton_Click(object sender, RoutedEventArgs e)
+        private void adminButton_Click(object sender, RoutedEventArgs e)
         {
-            MessageBox.Show("Hello, world!");
+           
         }
+
+      
     }
 }

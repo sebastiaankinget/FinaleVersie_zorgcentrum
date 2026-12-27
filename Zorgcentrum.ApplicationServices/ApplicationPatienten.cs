@@ -1,17 +1,49 @@
-﻿using System;
+﻿using infrastructuur;
+using NUnit.Framework.Internal;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel.Design;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using Zorgcentrum.ApplicationServices.Dtos;
+using Zorgcentrum.ApplicationServices.Interfaces;
+using Zorgcentrum.BuildingBlocks.Result;
 using Zorgcentrum.domein;
 using Zorgcentrum.infrastructuur;
 
-
+/*
 namespace Zorgcentrum.ApplicationServices
 {
     public class ApplicationPatienten
     {
+
+        private IPatientRepository _patientRepo;
+
+
+        public ApplicationPatienten(IPatientRepository patientRepo)
+        {
+            _patientRepo = patientRepo;
+        }
+       
+
+        public Result CreatePatient(string rijksregisternummer, string naam, string voornaam, string[] afdelingen)
+        {
+            try
+            {
+                _patientRepo.InsertPatient(rijksregisternummer, naam, voornaam);
+                foreach (var afdeling in afdelingen)
+                {
+                    _patientRepo.InsertAfdelingenVoorPatient(rijksregisternummer, afdeling);
+                }
+                return Result.Ok();
+            }
+            catch (Exception ex)
+            {
+                return Result.Fail(new Error($"Fout bij het aanmaken van de patiënt: {ex.Message}"));
+            }
+        }
+
         public static void RunPatiënten()
         {
             string filePath = "C:\\Users\\Sebas\\source\\repos\\Solution1\\infrastructuur\\Patienten.csv";
@@ -24,6 +56,7 @@ namespace Zorgcentrum.ApplicationServices
             {
 
                 infrastructuur.infrastructuur.DatabaseActions.InsertPatient(persoon.Rijksregisternummer, persoon.Naam, persoon.Voornaam);
+
 
                 Console.Write($"{persoon.Rijksregisternummer} - {persoon.Naam} - {persoon.Voornaam} - " +
                          $"- ");
@@ -86,3 +119,4 @@ namespace Zorgcentrum.ApplicationServices
     
     }
 }
+*/

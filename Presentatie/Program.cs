@@ -21,7 +21,7 @@ internal class Program
         switch (keuze)
         {
             case 1:
-                ApplicationPatienten.RunPatiënten();
+            //    ApplicationPatienten.RunPatiënten();
                 break;
 
             case 2:

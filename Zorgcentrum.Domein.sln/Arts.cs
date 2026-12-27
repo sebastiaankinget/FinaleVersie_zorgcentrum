@@ -7,10 +7,36 @@ using System.Threading.Tasks;
 using System.Windows.Markup;
 using Zorgcentrum.BuildingBlocks.Result;
 using Zorgcentrum.domein;
+using static Zorgcentrum.domein.Patient;
 namespace Zorgcentrum.domein
 {
     public class Arts : Persoon
     {
+
+        public interface IArtsRepositoryReadOnly
+        {
+            // Read operaties
+            Arts? GetById(string rijksregisternummer);
+
+            IReadOnlyCollection<Arts> GetAll();
+        }
+
+
+        public interface IPatientRepository : IPatientRepositoryReadOnly
+        {
+            // CRUD operaties
+            void InsertPatient(string rijksregisternummer, string Voornaam, string Naam, string RIZIV, string Specialisatie);
+
+            void InsertAfdelingenVoorArts(string rijksregisternummer, string afdelingCode);
+
+            void UpdateArts(Arts arts);
+
+            void DeleteArts(string rijksregisternummer);
+
+            void DeleteAfdelingenVoorArts(string rijksregisternummer, string afdelingCode);
+
+            void PrintArts(Arts arts);
+        }
         private string[] _afdelingen;
 
         public Array Afdelingen
