@@ -10,10 +10,11 @@
              StartupUri="MainWindow.xaml">
     <Application.Resources>
         <DataTemplate DataType="{x:Type viewmodels:ReadOnlyViewModel}">
-            <views:Read_OnlyView />
+            <views:ReadOnlyView />
         </DataTemplate>
-    
-    
+
+
+
         <DataTemplate DataType="{x:Type viewmodels:AdminViewModel}">
             <views:AdminView />
         </DataTemplate>

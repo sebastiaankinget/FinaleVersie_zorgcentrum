@@ -18,15 +18,7 @@ namespace ZorgcentrumWpf
     
 
 
-      private void readOnlyButton_Click(object sender, RoutedEventArgs e)
-        {
-
-        }
-
-        private void adminButton_Click(object sender, RoutedEventArgs e)
-        {
-           
-        }
+    
 
       
     }

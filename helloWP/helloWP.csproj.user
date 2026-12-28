@@ -5,7 +5,7 @@
     <Compile Update="Views\AdminView.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
-    <Compile Update="Views\Read-OnlyViewModel.xaml.cs">
+    <Compile Update="Views\ReadOnlyView.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
   </ItemGroup>

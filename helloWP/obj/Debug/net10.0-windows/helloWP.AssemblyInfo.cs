@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("helloWP")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cecf5984542d8aa39512a8e5b4cd6ca8f23af190")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+52e7d4bb4ec48c26ccdf1aec8f8187108f94fdd4")]
 [assembly: System.Reflection.AssemblyProductAttribute("helloWP")]
 [assembly: System.Reflection.AssemblyTitleAttribute("helloWP")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
