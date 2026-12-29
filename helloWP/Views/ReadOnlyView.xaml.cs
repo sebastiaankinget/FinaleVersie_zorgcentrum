@@ -12,10 +12,8 @@ using System.Windows.Shapes;
 
 namespace helloWP.Views
 {
-    /// <summary>
-    /// Interaction logic for ReadOnlyView.xaml
-    /// </summary>
-    public partial class ReadOnlyView : Window
+
+    public partial class ReadOnlyView : UserControl
     {
         public ReadOnlyView()
         {

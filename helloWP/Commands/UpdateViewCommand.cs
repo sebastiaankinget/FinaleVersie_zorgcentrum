@@ -2,7 +2,9 @@
 using System;
 using System.Collections.Generic;
 using System.Text;
+using System.Windows;
 using System.Windows.Input;
+using helloWP.Views;
 
 namespace helloWP.Commands
 {
@@ -25,6 +27,8 @@ namespace helloWP.Commands
 
         public void Execute(object parameter)
         {
+
+
             if (parameter.ToString() == "ReadOnly")
             {
                 viewModel.SelectedViewModel = new ReadOnlyViewModel();
