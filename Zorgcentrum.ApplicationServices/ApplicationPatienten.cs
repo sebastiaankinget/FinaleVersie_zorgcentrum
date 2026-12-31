@@ -92,7 +92,7 @@ namespace Zorgcentrum.ApplicationServices
                        
                         var line = reader.ReadLine();
 
-                        if (line != "RijksregisterNr;Naam;Voornaam;Afdelingen")
+                        if (line != "Rijksregisternummer;Naam;Voornaam;Afdelingen")
                         {
 
 

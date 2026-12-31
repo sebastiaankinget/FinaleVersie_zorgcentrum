@@ -16,24 +16,24 @@ namespace Zorgcentrum.domein
         public interface IArtsRepositoryReadOnly
         {
             // Read operaties
-            Arts? GetById(string rijksregisternummer);
+            Arts? GetById(string rijksregisterNr);
 
             IReadOnlyCollection<Arts> GetAll();
         }
 
 
-        public interface IPatientRepository : IPatientRepositoryReadOnly
+        public interface IArtsRepository : IArtsRepositoryReadOnly
         {
             // CRUD operaties
-            void InsertPatient(string rijksregisternummer, string Voornaam, string Naam, string RIZIV, string Specialisatie);
+            void InsertArts(string rijksregisterNr, string Voornaam, string Naam, string RIZIV, string Specialisatie);
 
-            void InsertAfdelingenVoorArts(string rijksregisternummer, string afdelingCode);
+            void InsertAfdelingenVoorArts(string rijksregisterNr, string afdelingCode);
 
             void UpdateArts(Arts arts);
 
-            void DeleteArts(string rijksregisternummer);
+            void DeleteArts(string rijksregisterNr);
 
-            void DeleteAfdelingenVoorArts(string rijksregisternummer, string afdelingCode);
+            void DeleteAfdelingenVoorArts(string rijksregisterNr, string afdelingCode);
 
             void PrintArts(Arts arts);
         }
@@ -69,7 +69,7 @@ namespace Zorgcentrum.domein
             }
         }
 
-        public Arts(string rijksregisternummer, string naam, string voornaam, string rIZIV, string specialisatie, string[] afdelingen) : base(rijksregisternummer, naam, voornaam)
+        public Arts(string rijksregisterNr, string naam, string voornaam, string rIZIV, string specialisatie, string[] afdelingen) : base(rijksregisterNr, naam, voornaam)
         {
             Afdelingen = afdelingen;
             RIZIV = rIZIV;
@@ -77,7 +77,7 @@ namespace Zorgcentrum.domein
         }
 
      
-        public static Result<Arts> Create(string rijksregisternummer, string naam, string voornaam, string rIZIV, string specialisatie, string[] afdelingen)
+        public static Result<Arts> Create(string rijksregisterNr, string naam, string voornaam, string rIZIV, string specialisatie, string[] afdelingen)
         {
 
             //maak argument exception afdeling != null en geen duplicaten
@@ -89,9 +89,9 @@ namespace Zorgcentrum.domein
 
             for (int i = 0; i < 12; i++)
             {
-                if (char.IsDigit(rijksregisternummer[i]))
+                if (char.IsDigit(rijksregisterNr[i]))
                 {
-                    rijkregisternummereerste9 += rijksregisternummer[i];
+                    rijkregisternummereerste9 += rijksregisterNr[i];
                 }
             }
 
@@ -133,33 +133,33 @@ namespace Zorgcentrum.domein
                 }
 
 
-                if (checkdigitstring != rijksregisternummer.Substring(13, 2) && checkdigitstring2000 != rijksregisternummer.Substring(13, 2))
+                if (checkdigitstring != rijksregisterNr.Substring(13, 2) && checkdigitstring2000 != rijksregisterNr.Substring(13, 2))
                 {
-                    errors.Add(Error.Create("Ongeldig rijksregisternummer."));
+                    errors.Add(Error.Create("Ongeldig rijksregisterNr."));
                 }
             }
             else
             {
-                if (checkdigit != long.Parse(rijksregisternummer.Substring(13, 2)) && checkdigit2000 != long.Parse(rijksregisternummer.Substring(13, 2)))
+                if (checkdigit != long.Parse(rijksregisterNr.Substring(13, 2)) && checkdigit2000 != long.Parse(rijksregisterNr.Substring(13, 2)))
                 {
-                    errors.Add(Error.Create("Ongeldig rijksregisternummer."));
+                    errors.Add(Error.Create("Ongeldig rijksregisterNr."));
                 }
 
             }
 
-            if (rijksregisternummer.Length != 15)
+            if (rijksregisterNr.Length != 15)
             {
-                errors.Add(Error.Create("rijksregisternummer moet 11 nummers bevatten."));
+                errors.Add(Error.Create("rijksregisterNr moet 11 nummers bevatten."));
             }
 
-            if (long.Parse(rijksregisternummer.Substring(3,2)) > 12 || long.Parse(rijksregisternummer.Substring(3, 2)) < 1)
+            if (long.Parse(rijksregisterNr.Substring(3,2)) > 12 || long.Parse(rijksregisterNr.Substring(3, 2)) < 1)
             {
-                errors.Add(Error.Create("Ongeldige maand in rijksregisternummer."));
+                errors.Add(Error.Create("Ongeldige maand in rijksregisterNr."));
             }
 
-            if(long.Parse(rijksregisternummer.Substring(6, 2)) > 31 || long.Parse(rijksregisternummer.Substring(6, 2)) < 1)
+            if(long.Parse(rijksregisterNr.Substring(6, 2)) > 31 || long.Parse(rijksregisterNr.Substring(6, 2)) < 1)
             {
-                errors.Add(Error.Create("Ongeldige dag in rijksregisternummer."));
+                errors.Add(Error.Create("Ongeldige dag in rijksregisterNr."));
             }
 
 
@@ -190,10 +190,10 @@ namespace Zorgcentrum.domein
             if (errors.Any())
                 {
                     return Result<Arts>.Failure(errors);
-                    //<(string rijksregisternummer, string naam, string voornaam, string rIZIV, string specialisatie, string[] afdelingen)>.Failure(errors); ;
+                    //<(string rijksregisterNr, string naam, string voornaam, string rIZIV, string specialisatie, string[] afdelingen)>.Failure(errors); ;
                 }
 
-                return Result<Arts>.Success(new Arts(rijksregisternummer, naam, voornaam, rIZIV, specialisatie, afdelingen));
+                return Result<Arts>.Success(new Arts(rijksregisterNr, naam, voornaam, rIZIV, specialisatie, afdelingen));
             
         }
        

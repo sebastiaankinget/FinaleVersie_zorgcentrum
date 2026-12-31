@@ -44,7 +44,7 @@ namespace Zorgcentrum.infrastructuur
             // Read-acties
             public void PrintPatientsTable()
             {
-                const string queryString = "SELECT Rijksregisternummer, Voornaam, Naam FROM dbo.Patienten ORDER BY Naam DESC;";
+                const string queryString = "SELECT RijksregisterNr, Voornaam, Naam FROM dbo.Patienten ORDER BY Naam DESC;";
 
                 using (SqlConnection connection = new SqlConnection(_connectionString))
                 using (SqlCommand command = new SqlCommand(queryString, connection))
@@ -58,7 +58,7 @@ namespace Zorgcentrum.infrastructuur
                         {
                             while (reader.Read())
                             {
-                                Console.WriteLine($"{reader["Rijksregisternummer"]}\t{reader["Voornaam"]}\t{reader["Naam"]}");
+                                Console.WriteLine($"{reader["RijksregisterNr"]}\t{reader["Voornaam"]}\t{reader["Naam"]}");
                             }
                         }
                         else
@@ -71,7 +71,7 @@ namespace Zorgcentrum.infrastructuur
 
             public void PrintArtsenTable()
             {
-                const string queryString = "SELECT Rijksregisternummer, Voornaam, Naam FROM dbo.Artsen ORDER BY Naam DESC;";
+                const string queryString = "SELECT RijksregisterNr, Voornaam, Naam FROM dbo.Artsen ORDER BY Naam DESC;";
 
                 using (SqlConnection connection = new SqlConnection(_connectionString))
                 using (SqlCommand command = new SqlCommand(queryString, connection))
@@ -85,7 +85,7 @@ namespace Zorgcentrum.infrastructuur
                         {
                             while (reader.Read())
                             {
-                                Console.WriteLine($"{reader["Rijksregisternummer"]}\t{reader["Voornaam"]}\t{reader["Naam"]}");
+                                Console.WriteLine($"{reader["RijksregisterNr"]}\t{reader["Voornaam"]}\t{reader["Naam"]}");
                             }
                         }
                         else
@@ -156,9 +156,9 @@ namespace Zorgcentrum.infrastructuur
                     }
                     }
             }
-            public static void InsertPatient(string rijksregisternummer, string Voornaam, string Naam)
+            public static void InsertPatient(string rijksregisterNr, string Voornaam, string Naam)
             {
-                const string insertSql = "INSERT INTO dbo.Patienten (rijksregisternummer, Voornaam, Naam) VALUES (@rijksregisternummer, @Voornaam, @Naam);";
+                const string insertSql = "INSERT INTO dbo.Patienten (rijksregisterNr, Voornaam, Naam) VALUES (@rijksregisterNr, @Voornaam, @Naam);";
                 
                 string defConnectionString = @"Data Source=(localdb)\MSSQLLocalDB; Initial Catalog=Zorgcentrum; Integrated Security=True";
 
@@ -167,7 +167,7 @@ namespace Zorgcentrum.infrastructuur
                     connection.Open();
                     using (SqlCommand insertCommand = new SqlCommand(insertSql, connection))
                     {
-                        insertCommand.Parameters.Add("@rijksregist ernummer", SqlDbType.VarChar).Value = rijksregisternummer;
+                        insertCommand.Parameters.Add("@rijksregist ernummer", SqlDbType.VarChar).Value = rijksregisterNr;
                         insertCommand.Parameters.Add("@Voornaam", SqlDbType.VarChar).Value = Voornaam;
                         insertCommand.Parameters.Add("@Naam", SqlDbType.VarChar).Value = Naam;
 
@@ -179,9 +179,9 @@ namespace Zorgcentrum.infrastructuur
             }
 
             // Insert-acties
-            public static void InsertAfdelingenVoorPatient(string Rijksregisternummer, string AfdelingCode)
+            public static void InsertAfdelingenVoorPatient(string RijksregisterNr, string AfdelingCode)
             {
-                const string insertSql = "INSERT INTO dbo.AfdelingenVoorPatient (Rijksregisternummer, AfdelingCode) VALUES (@Rijksregisternummer, @AfdelingCode);";
+                const string insertSql = "INSERT INTO dbo.AfdelingenVoorPatient (RijksregisterNr, AfdelingCode) VALUES (@RijksregisterNr, @AfdelingCode);";
                 string defConnectionString = @"Data Source=(localdb)\MSSQLLocalDB; Initial Catalog=Zorgcentrum; Integrated Security=True";
 
                 using (SqlConnection connection = new SqlConnection(defConnectionString))
@@ -189,18 +189,18 @@ namespace Zorgcentrum.infrastructuur
                     connection.Open();
                     using (SqlCommand insertCommand = new SqlCommand(insertSql, connection))
                     {
-                        insertCommand.Parameters.Add("@Rijksregisternummer", SqlDbType.VarChar).Value = Rijksregisternummer;
+                        insertCommand.Parameters.Add("@RijksregisterNr", SqlDbType.VarChar).Value = RijksregisterNr;
                         insertCommand.Parameters.Add("@AfdelingCode", SqlDbType.VarChar).Value = AfdelingCode;
                         
                         insertCommand.ExecuteNonQuery();
-                        Console.WriteLine($"Afdeling {AfdelingCode} voor Patiënt {Rijksregisternummer} toegevoegd.");
+                        Console.WriteLine($"Afdeling {AfdelingCode} voor Patiënt {RijksregisterNr} toegevoegd.");
                     }
                 }
             }
 
-            public static void InsertArts(string Rijksregisternummer, string Voornaam, string Naam, string RIZIV, string Specialisatie)
+            public static void InsertArts(string RijksregisterNr, string Voornaam, string Naam, string RIZIV, string Specialisatie)
             {
-                const string insertSql = "INSERT INTO dbo.Artsen (Rijksregisternummer, Voornaam, Naam, RIZIV, Specialisatie) VALUES (@Rijksregisternummer, @Voornaam, @Naam, @RIZIV, @Specialisatie);";
+                const string insertSql = "INSERT INTO dbo.Artsen (RijksregisterNr, Voornaam, Naam, RIZIV, Specialisatie) VALUES (@RijksregisterNr, @Voornaam, @Naam, @RIZIV, @Specialisatie);";
                 string defConnectionString = @"Data Source=(localdb)\MSSQLLocalDB; Initial Catalog=Zorgcentrum; Integrated Security=True";
 
                 using (SqlConnection connection = new SqlConnection(defConnectionString))
@@ -208,7 +208,7 @@ namespace Zorgcentrum.infrastructuur
                     connection.Open();
                     using (SqlCommand insertCommand = new SqlCommand(insertSql, connection))
                     {
-                        insertCommand.Parameters.Add("@Rijksregisternummer", SqlDbType.VarChar).Value = Rijksregisternummer;
+                        insertCommand.Parameters.Add("@RijksregisterNr", SqlDbType.VarChar).Value = RijksregisterNr;
                         insertCommand.Parameters.Add("@Voornaam", SqlDbType.VarChar).Value = Voornaam;
                         insertCommand.Parameters.Add("@Naam", SqlDbType.VarChar).Value = Naam;
                         insertCommand.Parameters.Add("@RIZIV", SqlDbType.VarChar).Value = RIZIV;
@@ -221,9 +221,9 @@ namespace Zorgcentrum.infrastructuur
             }
 
             // Insert-acties
-            public static void InsertAfdelingenVoorArts(string Rijksregisternummer, string AfdelingCode)
+            public static void InsertAfdelingenVoorArts(string RijksregisterNr, string AfdelingCode)
             {
-                const string insertSql = "INSERT INTO dbo.AfdelingenVoorArts (Rijksregisternummer, AfdelingCode) VALUES (@Rijksregisternummer, @AfdelingCode);";
+                const string insertSql = "INSERT INTO dbo.AfdelingenVoorArts (RijksregisterNr, AfdelingCode) VALUES (@RijksregisterNr, @AfdelingCode);";
                 string defConnectionString = @"Data Source=(localdb)\MSSQLLocalDB; Initial Catalog=Zorgcentrum; Integrated Security=True";
 
                 using (SqlConnection connection = new SqlConnection(defConnectionString))
@@ -231,11 +231,11 @@ namespace Zorgcentrum.infrastructuur
                     connection.Open();
                     using (SqlCommand insertCommand = new SqlCommand(insertSql, connection))
                     {
-                        insertCommand.Parameters.Add("@Rijksregisternummer", SqlDbType.VarChar).Value = Rijksregisternummer;
+                        insertCommand.Parameters.Add("@RijksregisterNr", SqlDbType.VarChar).Value = RijksregisterNr;
                         insertCommand.Parameters.Add("@AfdelingCode", SqlDbType.VarChar).Value = AfdelingCode.Trim('{').Trim('}');
 
                         insertCommand.ExecuteNonQuery();
-                        Console.WriteLine($"Afdeling {AfdelingCode} voor Arts {Rijksregisternummer} toegevoegd.");
+                        Console.WriteLine($"Afdeling {AfdelingCode} voor Arts {RijksregisterNr} toegevoegd.");
                     }
                 }
             }
@@ -243,7 +243,7 @@ namespace Zorgcentrum.infrastructuur
             public static void InsertAfspraak(int AfspraakId, string Type, DateTime DatumTijdStart, int DuurMin, string rijksregisterNrPatient, string rijksregisterNrArts, string AfdelingsCode, string extra1, string extra2)
             {
                 const string insertSql = @"INSERT INTO dbo.Afspraken
-                                      (AfspraakId, Type, DatumTijdStart, DuurMin, RijksregisterNummerPatient, RijksregisterNummerArts, AfdelingsCode, extra1, extra2)
+                                      (AfspraakId, Type, DatumTijdStart, DuurMin, RijksregisterNrPatient, RijksregisterNrArts, AfdelingsCode, extra1, extra2)
                                       VALUES
                                       (@AfspraakId, @Type, @DatumTijdStart, @DuurMin, @RijksregisterNrPatient, @RijksregisterNrArts, @AfdelingsCode, @extra1, @extra2);";
                 string defConnectionString = @"Data Source=(localdb)\MSSQLLocalDB; Initial Catalog=Zorgcentrum; Integrated Security=True";
@@ -269,7 +269,7 @@ namespace Zorgcentrum.infrastructuur
                     }
                 }
             }
-            public void DeletePatient(string rijksregisternummer)
+            public void DeletePatient(string rijksregisterNr)
             {
                 const string deleteSql = "DELETE FROM dbo.Patienten WHERE Rijksregisternummer = @Rijksregisternummer;";
 
@@ -278,40 +278,40 @@ namespace Zorgcentrum.infrastructuur
                     connection.Open();
                     using (SqlCommand deleteCommand = new SqlCommand(deleteSql, connection))
                     {
-                        deleteCommand.Parameters.Add("@Rijksregisternummer", SqlDbType.VarChar).Value = rijksregisternummer;
+                        deleteCommand.Parameters.Add("@RijksregisterNr", SqlDbType.VarChar).Value = rijksregisterNr;
                         int rowsAffected = deleteCommand.ExecuteNonQuery();
 
                         if (rowsAffected > 0)
                         {
-                            Console.WriteLine($"Patiënt met rijksregisternummer {rijksregisternummer} verwijderd.");
+                            Console.WriteLine($"Patiënt met rijksregisterNr {rijksregisterNr} verwijderd.");
                         }
                         else
                         {
-                            Console.WriteLine($"Geen patiënt gevonden met rijksregisternummer {rijksregisternummer}.");
+                            Console.WriteLine($"Geen patiënt gevonden met rijksregisterNr {rijksregisterNr}.");
                         }
                     }
                 }
             }
 
-            public void DeleteArts(string rijksregisternummer)
+            public void DeleteArts(string rijksregisterNr)
             {
-                const string deleteSql = "DELETE FROM dbo.Artsen WHERE Rijksregisternummer = @Rijksregisternummer;";
+                const string deleteSql = "DELETE FROM dbo.Artsen WHERE RijksregisterNr = @RijksregisterNr;";
 
                 using (SqlConnection connection = new SqlConnection(_connectionString))
                 {
                     connection.Open();
                     using (SqlCommand deleteCommand = new SqlCommand(deleteSql, connection))
                     {
-                        deleteCommand.Parameters.Add("@Rijksregisternummer", SqlDbType.VarChar).Value = rijksregisternummer;
+                        deleteCommand.Parameters.Add("@RijksregisterNr", SqlDbType.VarChar).Value = rijksregisterNr;
                         int rowsAffected = deleteCommand.ExecuteNonQuery();
 
                         if (rowsAffected > 0)
                         {
-                            Console.WriteLine($"Arts met rijksregisternummer {rijksregisternummer} verwijderd.");
+                            Console.WriteLine($"Arts met rijksregisterNr {rijksregisterNr} verwijderd.");
                         }
                         else
                         {
-                            Console.WriteLine($"Geen arts gevonden met rijksregisternummer {rijksregisternummer}.");
+                            Console.WriteLine($"Geen arts gevonden met rijksregisterNr {rijksregisterNr}.");
                         }
                     }
                 }

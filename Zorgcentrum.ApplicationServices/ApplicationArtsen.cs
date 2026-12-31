@@ -22,13 +22,13 @@ namespace Zorgcentrum.ApplicationServices
             {
 
 
-                infrastructuur.infrastructuur.DatabaseActions.InsertArts(persoon.Rijksregisternummer, persoon.Naam, persoon.Voornaam, persoon.RIZIV, persoon.Specialisatie);
+                infrastructuur.infrastructuur.DatabaseActions.InsertArts(persoon.RijksregisterNr, persoon.Naam, persoon.Voornaam, persoon.RIZIV, persoon.Specialisatie);
 
                           
                 foreach (var afdeling in persoon.Afdelingen)
                 {
                     string afdelingAsString = afdeling.ToString();
-                    infrastructuur.infrastructuur.DatabaseActions.InsertAfdelingenVoorArts(persoon.Rijksregisternummer, afdelingAsString);
+                    infrastructuur.infrastructuur.DatabaseActions.InsertAfdelingenVoorArts(persoon.RijksregisterNr, afdelingAsString);
 
                     Console.Write(afdeling);
 
@@ -73,7 +73,7 @@ namespace Zorgcentrum.ApplicationServices
 
 
                         result.Add(new Arts(
-                            values[0], // rijksregisternummer
+                            values[0], // rijksregisterNr
                             values[1], // naam
                             values[2],
                              values[3],

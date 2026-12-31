@@ -5,15 +5,15 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
         mc:Ignorable="d" 
         x:Class="ZorgcentrumWpf.MainWindow"  
-        Title="MainWindow" Height="450" Width="800">
+        Title="MainWindow" Height="450" Width="800" >
 
-    <Grid VerticalAlignment="Center" HorizontalAlignment="Center">
-        <Label  x:Name="titleLabel" FontSize="20" Content="Zorgcentrum Gebruikersapplicatie" HorizontalAlignment="Center" Margin="0,-94,0,0" VerticalAlignment="Top" Height="40"/>
-        <TextBlock x:Name="infoTextBlock" FontSize="17" HorizontalAlignment="Center" TextAlignment="Center" Margin="0,-49,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="170" Width="190"><Run Text="dit is"/><Run Text=" het Zorgcentrum gebruikers"/><Run Text="applicatie."/><LineBreak/><Run Text="hiermee kan je patiënten, artsen en afspraken beheren. "/><LineBreak/><Run Language="nl-nl" Text="kies hieronder welke modus u wilt gebruiken"/><LineBreak/><Run/><LineBreak/><Run/><LineBreak/><Run/></TextBlock>
-        <Button Content="Read-only modus"  x:Name="readOnlyButton" HorizontalAlignment="Left" Margin="0,123,0,0" VerticalAlignment="Top" Height="64" Width="137" Command="{Binding UpdateViewCommand}" CommandParameter="ReadOnly" Click="readonlyclicked"/>
-        <Button Content="Admin modus"  x:Name="adminButton" HorizontalAlignment="Left" Margin="401,123,0,0" VerticalAlignment="Top" Height="64" Width="137" Command="{Binding UpdateViewCommand}" CommandParameter="Admin" Click="adminclicked"/>
+    <Grid VerticalAlignment="Center" HorizontalAlignment="Center" Height="279">
+        <Label  x:Name="titleLabel" FontSize="20" Content="Zorgcentrum Gebruikersapplicatie" HorizontalAlignment="Center" Margin="0,-44,0,0" VerticalAlignment="Top" Height="40"/>
+        <TextBlock x:Name="infoTextBlock" FontSize="17" HorizontalAlignment="Center" TextAlignment="Center" Margin="0,1,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="170" Width="190"><Run Text="dit is"/><Run Text=" het Zorgcentrum gebruikers"/><Run Text="applicatie."/><LineBreak/><Run Text="hiermee kan je patiënten, artsen en afspraken beheren. "/><LineBreak/><Run Language="nl-nl" Text="kies hieronder welke modus u wilt gebruiken"/><LineBreak/><Run/><LineBreak/><Run/><LineBreak/><Run/></TextBlock>
+        <Button Content="Read-only modus"  x:Name="readOnlyButton" HorizontalAlignment="Left" Margin="0,173,0,0" VerticalAlignment="Top" Height="64" Width="137" Command="{Binding UpdateViewCommand}" CommandParameter="ReadOnly" Click="readonlyclicked"/>
+        <Button Content="Admin modus"  x:Name="adminButton" HorizontalAlignment="Left" Margin="401,173,0,0" VerticalAlignment="Top" Height="64" Width="137" Command="{Binding UpdateViewCommand}" CommandParameter="Admin" Click="adminclicked"/>
 
 
-        <ContentControl Content="{Binding SelectedViewModel}" />
+        <ContentControl Content="{Binding SelectedViewModel}" Margin="0,0,10,0" HorizontalAlignment="Right" Width="538" />
     </Grid>
 </Window>

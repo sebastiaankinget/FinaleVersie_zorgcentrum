@@ -9,18 +9,18 @@ namespace Zorgcentrum.domein
 {
     public abstract class Persoon
     {
-        private string _rijksregisternummer;
+        private string _rijksregisterNr;
         private string _naam;
         private string _voornaam;
 
-        public string Rijksregisternummer
+        public string RijksregisterNr
         {
-            get => _rijksregisternummer;
+            get => _rijksregisterNr;
             init
             {
 
 
-                _rijksregisternummer = value;
+                _rijksregisterNr = value;
             }
         }
 
@@ -43,9 +43,9 @@ namespace Zorgcentrum.domein
 
 
 
-        public Persoon(string rijksregisternummer, string naam, string voornaam)
+        public Persoon(string rijksregisterNr, string naam, string voornaam)
         {
-            Rijksregisternummer = rijksregisternummer;
+            RijksregisterNr = rijksregisterNr;
 
             Naam = naam;
 

@@ -15,33 +15,14 @@ namespace Zorgcentrum.domein
     public class Afspraak
     {
 
-        public interface IAfspraakRepositoryReadOnly
-        {
-            // Read operaties
-            Afspraak? GetById(int afspraakid);
-
-            IReadOnlyCollection<Afspraak> GetAll();
-        }
-
-
-        public interface IAfspraakRepository : IAfspraakRepositoryReadOnly
-        {
-            // CRUD operaties
-            void InsertAfspraak(int afspraakid, string type, DateTime datuumtijdstart, int duurMin, string rijksregisterNrPatient, string rijksregisterNrArts,
-                string afdelingCode, string extra1, string extra2);
-
-            void UpdateAfspraak(Afspraak afspraak);
-
-            void DeleteAfspraak(int afspraakid);
-
-
-            void PrintAfspraak(Afspraak afspraak);
-        }
+        /* 
+           */
         private int _afspraakid;
 
         public int Afspraakid
         {
-            get => _afspraakid; init
+            get => _afspraakid; 
+            set
             {
                 _afspraakid = value;
             }
@@ -52,7 +33,7 @@ namespace Zorgcentrum.domein
         public string Type
         {
             get => _type;
-            init
+            set
             {
                 _type = value;
             }
@@ -61,7 +42,8 @@ namespace Zorgcentrum.domein
 
         public int DuurMin
         {
-            get => _duurMin; init
+            get => _duurMin; 
+            set
             {
                 _duurMin = value;
             }
@@ -71,7 +53,8 @@ namespace Zorgcentrum.domein
 
         public string RijksregisterNrPatient
         {
-            get => _rijksregisterNrPatient; init
+            get => _rijksregisterNrPatient; 
+            set
             {
                 _rijksregisterNrPatient = value;
             }
@@ -80,7 +63,8 @@ namespace Zorgcentrum.domein
 
         public string RijksregisterNrArts
         {
-            get => _rijksregisterNrArts; init
+            get => _rijksregisterNrArts; 
+            set
             {
                 _rijksregisterNrArts = value;
             }
@@ -89,7 +73,8 @@ namespace Zorgcentrum.domein
 
         public string AfdelingCode
         {
-            get => _afdelingCode; init
+            get => _afdelingCode; 
+            set
             {
                 _afdelingCode = value;
             }
@@ -97,7 +82,8 @@ namespace Zorgcentrum.domein
         private string _extra1;
         public string Extra1
         {
-            get => _extra1; init
+            get => _extra1; 
+            set
             {
                 _extra1 = value;
             }
@@ -105,32 +91,36 @@ namespace Zorgcentrum.domein
         private string _extra2;
         public string Extra2
         {
-            get => _extra2; init
+            get => _extra2; 
+            set
             {
                 _extra2 = value;
             }
         }
 
 
-        private DateTime _datuumtijdstart;
+        private DateTime _datumtijdstart;
 
-        public DateTime Datuumtijdstart
+        public DateTime Datumtijdstart
         {
 
-            get => _datuumtijdstart;
+            get => _datumtijdstart;
             init
             {
-                _datuumtijdstart = value;
+                _datumtijdstart = value;
             }
         }
 
 
-        public Afspraak(int afspraakid, string type, DateTime datuumtijdstart, int duurMin, string rijksregisterNrPatient, string rijksregisterNrArts,
+        // Parameterloze constructor (vereist voor object initializer)
+        public Afspraak() { }
+
+        public Afspraak(int afspraakid, string type, DateTime datumtijdstart, int duurMin, string rijksregisterNrPatient, string rijksregisterNrArts,
             string afdelingCode, string extra1, string extra2)
         {
             Afspraakid = afspraakid;
             Type = type;
-            Datuumtijdstart = datuumtijdstart;
+            Datumtijdstart = datumtijdstart;
             DuurMin = duurMin;
             RijksregisterNrPatient = rijksregisterNrPatient;
             RijksregisterNrArts = rijksregisterNrArts;
@@ -141,7 +131,7 @@ namespace Zorgcentrum.domein
         }
 
         
-        public static Result<Afspraak> Create(int afspraakid, string type, DateTime datuumtijdstart, int duurMin, string rijksregisterNrPatient, string rijksregisterNrArts,
+        public static Result<Afspraak> Create(int afspraakid, string type, DateTime datumtijdstart, int duurMin, string rijksregisterNrPatient, string rijksregisterNrArts,
             string afdelingCode, string extra1, string extra2)
         {
 
@@ -155,7 +145,7 @@ namespace Zorgcentrum.domein
                 return Result<Afspraak>.Failure(errors);
             }
 
-            return Result<Afspraak>.Success(new Afspraak(afspraakid, type, datuumtijdstart, duurMin, rijksregisterNrPatient, rijksregisterNrArts, afdelingCode, extra1, extra2));
+            return Result<Afspraak>.Success(new Afspraak(afspraakid, type, datumtijdstart, duurMin, rijksregisterNrPatient, rijksregisterNrArts, afdelingCode, extra1, extra2));
 
 
         }
@@ -163,8 +153,32 @@ namespace Zorgcentrum.domein
 
 
     }
+
+    public interface IAfspraakRepositoryReadOnly
+    {
+        // Read operaties
+        Afspraak? GetById(int afspraakid);
+
+        IReadOnlyCollection<Afspraak> GetAll();
+    }
+
+    public interface IAfspraakRepository : IAfspraakRepositoryReadOnly
+    {
+        // CRUD operaties
+        void InsertAfspraak(int afspraakid, string type, DateTime datumtijdstart, int duurMin, string rijksregisterNrPatient, string rijksregisterNrArts,
+            string afdelingCode, string extra1, string extra2);
+
+        void UpdateAfspraak(Afspraak afspraak);
+
+        void DeleteAfspraak(int afspraakid);
+
+
+        void PrintAfspraak(Afspraak afspraak);
+    }
+
     public interface IAfsprakenRepository
     {
-        Result<Afspraak> GetAfspraken();
+        // TODO: meerdere afspraken Result<Afspraak> GetAfspraken();
+        Result<IReadOnlyCollection<Afspraak>> GetAfspraken();
     }
 }

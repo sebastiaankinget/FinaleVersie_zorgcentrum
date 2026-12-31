@@ -8,4 +8,17 @@
     <UseWPF>true</UseWPF>
   </PropertyGroup>
 
+  <ItemGroup>
+    <PackageReference Include="Caliburn.Micro.Start" Version="3.2.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\infrastructuur\infrastructuur.csproj" />
+    <ProjectReference Include="..\Presentatie\Presentatie.csproj" />
+    <ProjectReference Include="..\Zorgcentrum.ApplicationServices\Zorgcentrum.ApplicationServices.csproj" />
+    <ProjectReference Include="..\Zorgcentrum.BuildingBlocks\Zorgcentrum.BuildingBlocks.csproj" />
+    <ProjectReference Include="..\Zorgcentrum.Domein.sln\Zorgcentrum.Domein.sln.csproj" />
+    <ProjectReference Include="..\Zorgcentrum.domein.Test2\Zorgcentrum.domein.Test2.csproj" />
+  </ItemGroup>
+
 </Project>

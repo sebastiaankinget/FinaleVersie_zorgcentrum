@@ -20,11 +20,11 @@ namespace Zorgcentrum.ApplicationServices
             foreach (var afspraak in afspraken)
             {
 
-                infrastructuur.infrastructuur.DatabaseActions.InsertAfspraak(afspraak.Afspraakid, afspraak.Type, afspraak.Datuumtijdstart, afspraak.DuurMin, 
+                infrastructuur.infrastructuur.DatabaseActions.InsertAfspraak(afspraak.Afspraakid, afspraak.Type, afspraak.Datumtijdstart, afspraak.DuurMin, 
                     afspraak.RijksregisterNrPatient, afspraak.RijksregisterNrArts, afspraak.AfdelingCode, afspraak.Extra1, afspraak.Extra2);
 
 
-                Console.WriteLine($"{afspraak.Afspraakid} - {afspraak.Type} - {afspraak.Datuumtijdstart} - " +
+                Console.WriteLine($"{afspraak.Afspraakid} - {afspraak.Type} - {afspraak.Datumtijdstart} - " +
                         $"{afspraak.DuurMin} - {afspraak.RijksregisterNrPatient} - {afspraak.RijksregisterNrArts} - {afspraak.AfdelingCode} - {afspraak.Extra1} - {afspraak.Extra2}");
 
 
@@ -82,7 +82,7 @@ namespace Zorgcentrum.ApplicationServices
                             result.Add(new Afspraak(
                              int.Parse(values[0]), // Afspraakid
                              values[1], // Type
-                             DateTime.Parse(values[2]), // Datuumtijdstart
+                             DateTime.Parse(values[2]), // Datumtijdstart
                              int.Parse(values[3]), // DuurMin
                              values[4], // RijksregisterNrPatient
                              values[5], // RijksregisterNrArts
@@ -98,7 +98,7 @@ namespace Zorgcentrum.ApplicationServices
                             result.Add(new Afspraak(
                              int.Parse(values[0]), // Afspraakid
                              values[1], // Type: CONSULTATIE, OPERATIE, CONTROLE
-                             DateTime.Parse(values[2]), // Datuumtijdstart
+                             DateTime.Parse(values[2]), // Datumtijdstart
                              int.Parse(values[3]), // DuurMin
                              values[4], // RijksregisterNrPatient
                              values[5], // RijksregisterNrArts
@@ -114,7 +114,7 @@ namespace Zorgcentrum.ApplicationServices
                             result.Add(new Afspraak(
                                     int.Parse(values[0]), // Afspraakid
                                     values[1], // Type
-                                    DateTime.Parse(values[2]), // Datuumtijdstart
+                                    DateTime.Parse(values[2]), // Datumtijdstart
                                     int.Parse(values[3]), // DuurMin
                                     values[4], // RijksregisterNrPatient
                                     values[5], // RijksregisterNrArts

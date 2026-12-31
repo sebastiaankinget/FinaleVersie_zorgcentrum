@@ -9,6 +9,7 @@
              xmlns:viewmodels="clr-namespace:helloWP.ViewModels"
              StartupUri="MainWindow.xaml">
     <Application.Resources>
+        
         <DataTemplate DataType="{x:Type viewmodels:ReadOnlyViewModel}">
             <views:ReadOnlyView />
         </DataTemplate>

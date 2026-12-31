@@ -36,7 +36,7 @@ namespace Zorgcentrum.Domein.Test
         }
 
         [Fact]
-        public void OngeldigRijksregisternummer()
+        public void OngeldigRijksregisterNr()
         {
 
 

@@ -21,14 +21,14 @@ namespace infrastructuur
             throw new NotImplementedException();
         }
 
-        public Arts? GetById(string rijksregisternummer)
+        public Arts? GetById(string rijksregisterNr)
         {
             throw new NotImplementedException();
         }
-        public void InsertArts(string rijksregisternummer, string Voornaam, string Naam, string RIZIV, string Specialisatie)
+        public void InsertArts(string rijksregisterNr, string Voornaam, string Naam, string RIZIV, string Specialisatie)
         {
 
-            const string insertSql = "INSERT INTO dbo.Arts (rijksregisternummer, Voornaam, Naam, RIZIV, Specialisatie) VALUES (@rijksregisternummer, @Voornaam, @Naam, @RIZIV, @Specialisatie);";
+            const string insertSql = "INSERT INTO dbo.Arts (rijksregisterNr, Voornaam, Naam, RIZIV, Specialisatie) VALUES (@rijksregisterNr, @Voornaam, @Naam, @RIZIV, @Specialisatie);";
 
             string defConnectionString = @"Data Source=(localdb)\MSSQLLocalDB; Initial Catalog=Zorgcentrum; Integrated Security=True";
 
@@ -37,7 +37,7 @@ namespace infrastructuur
                 connection.Open();
                 using (SqlCommand insertCommand = new SqlCommand(insertSql, connection))
                 {
-                    insertCommand.Parameters.Add("@rijksregisternummer", SqlDbType.VarChar).Value = rijksregisternummer;
+                    insertCommand.Parameters.Add("@rijksregisterNr", SqlDbType.VarChar).Value = rijksregisterNr;
                     insertCommand.Parameters.Add("@Voornaam", SqlDbType.VarChar).Value = Voornaam;
                     insertCommand.Parameters.Add("@Naam", SqlDbType.VarChar).Value = Naam;
                     insertCommand.Parameters.Add("@RIZIV", SqlDbType.VarChar).Value = RIZIV;
@@ -45,7 +45,7 @@ namespace infrastructuur
 
                     insertCommand.ExecuteNonQuery();
 
-                    Console.WriteLine($"Arts {rijksregisternummer}, {Voornaam}, {Naam}, {RIZIV}, {Specialisatie} toegevoegd.");
+                    Console.WriteLine($"Arts {rijksregisterNr}, {Voornaam}, {Naam}, {RIZIV}, {Specialisatie} toegevoegd.");
                 }
             }
 
@@ -54,26 +54,26 @@ namespace infrastructuur
         }
 
 
-        public void InsertAfdelingenVoorArts(string rijksregisternummer, string afdelingCode)
+        public void InsertAfdelingenVoorArts(string rijksregisterNr, string afdelingCode)
         {
-            const string insertSql = "INSERT INTO dbo.AfdelingenVoorArts (Rijksregisternummer, AfdelingCode) VALUES (@Rijksregisternummer, @AfdelingCode);";
+            const string insertSql = "INSERT INTO dbo.AfdelingenVoorArts (RijksregisterNr, AfdelingCode) VALUES (@RijksregisterNr, @AfdelingCode);";
 
             using (SqlConnection connection = new SqlConnection(_connectionString))
             {
                 connection.Open();
                 using (SqlCommand insertCommand = new SqlCommand(insertSql, connection))
                 {
-                    insertCommand.Parameters.Add("@Rijksregisternummer", SqlDbType.VarChar).Value = rijksregisternummer;
+                    insertCommand.Parameters.Add("@RijksregisterNr", SqlDbType.VarChar).Value = rijksregisterNr;
                     insertCommand.Parameters.Add("@AfdelingCode", SqlDbType.VarChar).Value = afdelingCode;
                     int rowsAffected = insertCommand.ExecuteNonQuery();
 
                     if (rowsAffected > 0)
                     {
-                        Console.WriteLine($"Afdeling {afdelingCode} voor Arts met rijksregisternummer {rijksregisternummer} toegevoegd.");
+                        Console.WriteLine($"Afdeling {afdelingCode} voor Arts met rijksregisterNr {rijksregisterNr} toegevoegd.");
                     }
                     else
                     {
-                        Console.WriteLine($"Geen arts gevonden met rijksregisternummer {rijksregisternummer}.");
+                        Console.WriteLine($"Geen arts gevonden met rijksregisterNr {rijksregisterNr}.");
                     }
                 }
             }
@@ -82,76 +82,76 @@ namespace infrastructuur
         }
 
 
-        public void UpdateArts(string rijksregisternummer)
+        public void UpdateArts(string rijksregisterNr)
         {
-            const string updateSql = "UPDATE dbo.Arts SET Voornaam = @Voornaam, Naam = @Naam , RIZIV = @RIZIV, Specialisatie = @Specialisatie WHERE Rijksregisternummer = @Rijksregisternummer;";
+            const string updateSql = "UPDATE dbo.Arts SET Voornaam = @Voornaam, Naam = @Naam , RIZIV = @RIZIV, Specialisatie = @Specialisatie WHERE RijksregisterNr = @RijksregisterNr;";
 
             using (SqlConnection connection = new SqlConnection(_connectionString))
             {
                 connection.Open();
                 using (SqlCommand updateCommand = new SqlCommand(updateSql, connection))
                 {
-                    updateCommand.Parameters.Add("@Rijksregisternummer", SqlDbType.VarChar).Value = rijksregisternummer;
+                    updateCommand.Parameters.Add("@RijksregisterNr", SqlDbType.VarChar).Value = rijksregisterNr;
                     int rowsAffected = updateCommand.ExecuteNonQuery();
 
                     if (rowsAffected > 0)
                     {
-                        Console.WriteLine($"Arts met rijksregisternummer {rijksregisternummer} geüpdatet.");
+                        Console.WriteLine($"Arts met rijksregisterNr {rijksregisterNr} geüpdatet.");
                     }
                     else
                     {
-                        Console.WriteLine($"Geen arts gevonden met rijksregisternummer {rijksregisternummer}.");
+                        Console.WriteLine($"Geen arts gevonden met rijksregisterNr {rijksregisterNr}.");
                     }
                 }
             }
         }
 
 
-        public void DeleteArts(string rijksregisternummer)
+        public void DeleteArts(string rijksregisterNr)
         {
-            const string deleteSql = "DELETE FROM dbo.Artsen WHERE Rijksregisternummer = @Rijksregisternummer;";
+            const string deleteSql = "DELETE FROM dbo.Artsen WHERE RijksregisterNr = @RijksregisterNr;";
 
             using (SqlConnection connection = new SqlConnection(_connectionString))
             {
                 connection.Open();
                 using (SqlCommand deleteCommand = new SqlCommand(deleteSql, connection))
                 {
-                    deleteCommand.Parameters.Add("@Rijksregisternummer", SqlDbType.VarChar).Value = rijksregisternummer;
+                    deleteCommand.Parameters.Add("@RijksregisterNr", SqlDbType.VarChar).Value = rijksregisterNr;
                     int rowsAffected = deleteCommand.ExecuteNonQuery();
 
                     if (rowsAffected > 0)
                     {
-                        Console.WriteLine($"Arts met rijksregisternummer {rijksregisternummer} verwijderd.");
+                        Console.WriteLine($"Arts met rijksregisterNr {rijksregisterNr} verwijderd.");
                     }
                     else
                     {
-                        Console.WriteLine($"Geen arts gevonden met rijksregisternummer {rijksregisternummer}.");
+                        Console.WriteLine($"Geen arts gevonden met rijksregisterNr {rijksregisterNr}.");
                     }
                 }
             }
 
         }
 
-        public void DeleteAfdelingenVoorArts(string rijksregisternummer, string afdelingCode)
+        public void DeleteAfdelingenVoorArts(string rijksregisterNr, string afdelingCode)
         {
-            const string deleteSql = "DELETE FROM dbo.AfdelingenVoorArts WHERE Rijksregisternummer = @Rijksregisternummer AND AfdelingCode = @AfdelingCode;";
+            const string deleteSql = "DELETE FROM dbo.AfdelingenVoorArts WHERE RijksregisterNr = @RijksregisterNr AND AfdelingCode = @AfdelingCode;";
 
             using (SqlConnection connection = new SqlConnection(_connectionString))
             {
                 connection.Open();
                 using (SqlCommand deleteCommand = new SqlCommand(deleteSql, connection))
                 {
-                    deleteCommand.Parameters.Add("@Rijksregisternummer", SqlDbType.VarChar).Value = rijksregisternummer;
+                    deleteCommand.Parameters.Add("@RijksregisterNr", SqlDbType.VarChar).Value = rijksregisterNr;
                     deleteCommand.Parameters.Add("@AfdelingCode", SqlDbType.VarChar).Value = afdelingCode;
                     int rowsAffected = deleteCommand.ExecuteNonQuery();
 
                     if (rowsAffected > 0)
                     {
-                        Console.WriteLine($"Afdeling {afdelingCode} voor Patiënt met rijksregisternummer {rijksregisternummer} verwijderd.");
+                        Console.WriteLine($"Afdeling {afdelingCode} voor Patiënt met rijksregisterNr {rijksregisterNr} verwijderd.");
                     }
                     else
                     {
-                        Console.WriteLine($"Geen patiënt gevonden met rijksregisternummer {rijksregisternummer}.");
+                        Console.WriteLine($"Geen patiënt gevonden met rijksregisterNr {rijksregisterNr}.");
                     }
                 }
             }
@@ -163,7 +163,7 @@ namespace infrastructuur
 
         public void PrintArts(Arts arts)
         {
-            const string queryString = "SELECT Rijksregisternummer, Voornaam, Naam, RIZIV, Specialisatie FROM dbo.Artsen ORDER BY Naam DESC;";
+            const string queryString = "SELECT RijksregisterNr, Voornaam, Naam, RIZIV, Specialisatie FROM dbo.Artsen ORDER BY Naam DESC;";
 
             using (SqlConnection connection = new SqlConnection(_connectionString))
             using (SqlCommand command = new SqlCommand(queryString, connection))
@@ -177,7 +177,7 @@ namespace infrastructuur
                     {
                         while (reader.Read())
                         {
-                            Console.WriteLine($"{reader["Rijksregisternummer"]}\t{reader["Voornaam"]}\t{reader["Naam"]}\t{reader["RIZIV"]}\t{reader["Specialisatie"]}");
+                            Console.WriteLine($"{reader["RijksregisterNr"]}\t{reader["Voornaam"]}\t{reader["Naam"]}\t{reader["RIZIV"]}\t{reader["Specialisatie"]}");
                         }
                     }
                     else

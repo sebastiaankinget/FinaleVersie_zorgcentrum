@@ -13,4 +13,8 @@
     <SourceRoot Include="C:\Users\Sebas\.nuget\packages\" />
     <SourceRoot Include="C:\Program Files (x86)\Microsoft Visual Studio\Shared\NuGetPackages\" />
   </ItemGroup>
+  <PropertyGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <Pkgxunit_analyzers Condition=" '$(Pkgxunit_analyzers)' == '' ">C:\Users\Sebas\.nuget\packages\xunit.analyzers\1.18.0</Pkgxunit_analyzers>
+    <PkgCaliburn_Micro_Start Condition=" '$(PkgCaliburn_Micro_Start)' == '' ">C:\Users\Sebas\.nuget\packages\caliburn.micro.start\3.2.0</PkgCaliburn_Micro_Start>
+  </PropertyGroup>
 </Project>
