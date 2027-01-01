@@ -17,18 +17,7 @@ namespace ZorgcentrumWpf
         {
             InitializeComponent(); // Now recognized if other issues are fixed  
 
-            DataContext = new MainViewModel();
-
-            _afspraakRepository = new AfsprakenRepository();
-
-          Result<IReadOnlyCollection<Afspraak>> result = _afspraakRepository.GetAfspraken();
-
-
-
-      //      ObservableCollection<Afspraak> afsprakenCollection = new ObservableCollection<Afspraak>(result.Value);
-
-    //        Afsprakendatagrid.ItemsSource = afsprakenCollection;
-
+   
 
         }
     

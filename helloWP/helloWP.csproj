@@ -21,4 +21,10 @@
     <ProjectReference Include="..\Zorgcentrum.domein.Test2\Zorgcentrum.domein.Test2.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Compile Update="Views\MaakAfspraakView.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+
 </Project>

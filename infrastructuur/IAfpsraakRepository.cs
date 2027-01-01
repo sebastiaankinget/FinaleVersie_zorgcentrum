@@ -189,6 +189,7 @@ namespace infrastructuur
                                 // DuurMin = reader.IsDBNull(3) ? null : reader.GetInt32(3),
                                 RijksregisterNrPatient = reader.GetString(4),
                                 RijksregisterNrArts = reader.GetString(5),
+                                AfdelingCode = reader.GetString(6),
                          
                                 Extra1 = reader.IsDBNull(7) ? null : reader.GetString(7),
                                 Extra2 = reader.IsDBNull(8) ? null : reader.GetString(8)

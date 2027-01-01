@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "helloWP": {
+      "commandName": "Project",
+      "workingDirectory": "C:\\Repos\\FinaleVersie_zorgcentrum"
+    }
+  }
+}

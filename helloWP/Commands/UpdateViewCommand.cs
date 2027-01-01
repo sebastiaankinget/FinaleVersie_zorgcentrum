@@ -27,9 +27,12 @@ namespace helloWP.Commands
 
         public void Execute(object parameter)
         {
+                    if (parameter.ToString() == "MaakAfspraak")
+            {
+                viewModel.SelectedViewModel = new MaakAfspraakViewModel();
+            }
 
-
-            if (parameter.ToString() == "ReadOnly")
+            else if (parameter.ToString() == "ReadOnly")
             {
                 viewModel.SelectedViewModel = new ReadOnlyViewModel();
             }
@@ -37,6 +40,9 @@ namespace helloWP.Commands
             {
                 viewModel.SelectedViewModel = new AdminViewModel();
             }
+
+
+    
 
         }
     }
