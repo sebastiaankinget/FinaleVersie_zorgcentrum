@@ -1,27 +1,113 @@
 ﻿<UserControl x:Class="helloWP.Views.AdminView"
-        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:helloWP.Views"
-        mc:Ignorable="d"
-        d:DesignHeight="450" d:DesignWidth="800" Background="White" >
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:local="clr-namespace:helloWP.Views"
+             mc:Ignorable="d"
+             d:DesignHeight="450" d:DesignWidth="800" Background="White">
 
-    <Grid Margin="0,-14,-169,8">
-        <Label x:Name="titleLabel" FontSize="20" Content="Zorgcentrum Gebruikersapplicatie" HorizontalAlignment="Left" Margin="128,-51,0,0" VerticalAlignment="Top" Height="40"/>
-        <DataGrid x:Name="Afsprakendatagrid" d:ItemsSource="{d:SampleData ItemCount=4}" Margin="-50,10,300,0" CanUserAddRows="False" Width="450"/>
+    <Grid Margin="-89,0,0,-60">
+        <Grid.Resources>
+            <Style TargetType="DockPanel">
+                <Setter Property="Margin" Value="10"/>
+            </Style>
+        </Grid.Resources>
 
-        <Button Content="filter" HorizontalAlignment="Left" Margin="510,77,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.534,-1.503" Click="FilterAfspraakId_Click"/>
-        <Label Content="filter by afspraakID" HorizontalAlignment="Left" Margin="470,10,0,0" VerticalAlignment="Top" RenderTransformOrigin="1.62,0.597"/>
-        <TextBox x:Name="minAfspraakId" HorizontalAlignment="Left" Margin="445,49,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="60" />
-        <TextBox x:Name="maxAfspraakId" HorizontalAlignment="Left" Margin="540,50,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="60" />
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="375" />
+            <ColumnDefinition Width="300" />
+            <ColumnDefinition Width="300" />
+        </Grid.ColumnDefinitions>
 
-        <Button Content="filter" HorizontalAlignment="Left" Margin="510,167,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.534,-1.503" Click="FilterAfdeling_Click"/>
-        <Label Content="filter by afdeling" HorizontalAlignment="Left" Margin="477,100,0,0" VerticalAlignment="Top" RenderTransformOrigin="1.62,0.597"/>
-        <TextBox x:Name="afdelingTextBox" HorizontalAlignment="Left" Margin="495,140,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="60" />
-        <Button Content="Maak Afspraak" HorizontalAlignment="Left" Margin="510,0,0,0" VerticalAlignment="Center" Command= "{Binding MaakAfspraakCommand}" CommandParameter="MaakAfspraak"/>
+        <!-- LINKERKOLOM: Titel + DataGrid -->
+        <DockPanel Grid.Column="0" Grid.ColumnSpan="2" Margin="10,10,295,10">
+            <Label x:Name="titleLabel" 
+                   DockPanel.Dock="Top" 
+                   FontSize="20" 
+                   FontWeight="Bold"
+                   Content="Zorgcentrum Gebruikersapplicatie" />
+
+            <DataGrid x:Name="Afsprakendatagrid" 
+                      d:ItemsSource="{d:SampleData ItemCount=4}" 
+                      CanUserAddRows="False" />
+        </DockPanel>
+
+        <!-- RECHTERKOLOM: Filters + Actieknoppen -->
+        <DockPanel Grid.Column="1">
+            <Label DockPanel.Dock="Top" 
+                   FontSize="20" 
+                   FontWeight="Bold" 
+                   Content="Filters &amp; Acties" />
+
+            <StackPanel DockPanel.Dock="Bottom" 
+                        Orientation="Horizontal" 
+                        HorizontalAlignment="Right" 
+                        Margin="0,10,0,0">
+
+
+            </StackPanel>
+
+            <!-- De filters vullen het middengedeelte netjes onder elkaar op -->
+            <StackPanel>
+                <StackPanel.Resources>
+                    <Style TargetType="StackPanel">
+                        <Setter Property="Margin" Value="0,0,0,15"/>
+                    </Style>
+                </StackPanel.Resources>
+
+                <!-- Filter 1: AfspraakID -->
+                <StackPanel>
+                    <Label Content="Filter by afspraakID" FontWeight="SemiBold"/>
+                    <StackPanel Orientation="Horizontal" Margin="0,2,0,5">
+                        <TextBox x:Name="minAfspraakId" Width="60" Margin="0,0,10,0" ToolTip="Min ID"/>
+                        <TextBox x:Name="maxAfspraakId" Width="60" Margin="0,0,10,0" ToolTip="Max ID"/>
+                    </StackPanel>
 
 
 
+
+                    <Button Content="Filter" Padding="8,2" Click="FilterAfspraakId_Click" Width="60" HorizontalAlignment="Left"/>
+
+
+
+                </StackPanel>
+
+                <!-- Filter 2: Afdeling -->
+                <StackPanel>
+                    <Label Content="Filter by afdeling" FontWeight="SemiBold"/>
+                    <StackPanel Orientation="Horizontal" Margin="0,2,0,5">
+                        <TextBox x:Name="afdelingTextBox" Width="130" Margin="0,0,10,0"/>
+                    </StackPanel>
+                    <Button Content="Filter" Padding="8,2" Click="FilterAfdeling_Click" Width="60" HorizontalAlignment="Left"  />
+
+                </StackPanel>
+               <!-- <Button Content="Maak Afspraak" 
+Padding="8,4"
+Command="{Binding MaakAfspraakCommand}" 
+CommandParameter="MaakAfspraak"
+               Width="100" Height="28"  />-->
+                <Button Content="Maak Afspraak"
+        HorizontalAlignment="Left"
+        Margin="126,331,0,0"
+        VerticalAlignment="Top"
+        Command="{Binding DataContext.NavigateCommand, RelativeSource={RelativeSource AncestorType=Window}}"
+        CommandParameter="MaakAfspraak" />
+
+
+
+            </StackPanel>
+        </DockPanel>
+        <DockPanel Grid.Column="1" Grid.ColumnSpan="2" Margin="161,0,159,20">
+
+
+
+            <StackPanel DockPanel.Dock="Bottom" 
+             Orientation="Horizontal" 
+             Margin="0,10,0,0">
+
+
+            </StackPanel>
+        </DockPanel>
     </Grid>
 </UserControl>

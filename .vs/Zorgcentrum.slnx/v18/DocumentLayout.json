@@ -3,28 +3,24 @@
   "WorkspaceRootPath": "C:\\Repos\\FinaleVersie_zorgcentrum\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\views\\adminview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\views\\adminview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\views\\adminview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\views\\adminview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\commands\\updateviewcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\commands\\updateviewcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\viewmodels\\adminviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\viewmodels\\adminviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\views\\adminview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\views\\adminview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\viewmodels\\maakafspraakviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\viewmodels\\maakafspraakviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\views\\maakafspraakview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -35,14 +31,6 @@
       "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\views\\maakafspraakview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\views\\readonlyview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\views\\readonlyview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\views\\readonlyview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\views\\readonlyview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -51,20 +39,20 @@
       "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\viewmodels\\maakafspraakviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\viewmodels\\maakafspraakviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\views\\adminview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\views\\adminview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\bootstrapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\bootstrapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\views\\readonlyview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\views\\readonlyview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\viewmodels\\shellviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\viewmodels\\shellviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\viewmodels\\readonlyviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -73,6 +61,22 @@
     {
       "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\views\\readonlyview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\views\\readonlyview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\bootstrapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\bootstrapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B2DBFB51-8FCE-3146-1624-2EF13D97F5DD}|Infrastructuur{B2DBFB51-8FCE-3146-1624-2EF13D97F5DD}|C:\\Repos\\OpdrachtZorgcentrum\\source\\repos\\wpf\\Zorgcentrum\\infrastructuur\\create_Afdelingen.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
@@ -107,10 +111,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A52749FA-4634-4E14-8C76-8E1CF1C382EC}|infrastructuur\\infrastructuur.csproj|c:\\repos\\finaleversie_zorgcentrum\\infrastructuur\\infrastructuur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A52749FA-4634-4E14-8C76-8E1CF1C382EC}|infrastructuur\\infrastructuur.csproj|solutionrelative:infrastructuur\\infrastructuur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|c:\\repos\\finaleversie_zorgcentrum\\hellowp\\viewmodels\\shellviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F405EA02-E4C1-4115-8BA5-333B3924AA14}|helloWP\\helloWP.csproj|solutionrelative:hellowp\\viewmodels\\shellviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DE636C97-9919-71A7-9BC2-3984DF9AAA41}|Zorgcentrum.Domein.sln\\Zorgcentrum.Domein.sln.csproj|c:\\repos\\finaleversie_zorgcentrum\\zorgcentrum.domein.sln\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -148,7 +148,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 998,
-          "SelectedChildIndex": 24,
+          "SelectedChildIndex": 26,
           "Children": [
             {
               "$type": "Bookmark",
@@ -240,7 +240,35 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\App.xaml.cs",
+              "RelativeDocumentMoniker": "helloWP\\App.xaml.cs",
+              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\App.xaml.cs",
+              "RelativeToolTip": "helloWP\\App.xaml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA2wBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T15:33:11.555Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MaakAfspraakViewModel.cs",
+              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\ViewModels\\MaakAfspraakViewModel.cs",
+              "RelativeDocumentMoniker": "helloWP\\ViewModels\\MaakAfspraakViewModel.cs",
+              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\ViewModels\\MaakAfspraakViewModel.cs",
+              "RelativeToolTip": "helloWP\\ViewModels\\MaakAfspraakViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T09:15:56.126Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "MaakAfspraakView.xaml.cs",
               "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Views\\MaakAfspraakView.xaml.cs",
               "RelativeDocumentMoniker": "helloWP\\Views\\MaakAfspraakView.xaml.cs",
@@ -254,61 +282,21 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "MaakAfspraakView.xaml",
-              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Views\\MaakAfspraakView.xaml",
-              "RelativeDocumentMoniker": "helloWP\\Views\\MaakAfspraakView.xaml",
-              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Views\\MaakAfspraakView.xaml",
-              "RelativeToolTip": "helloWP\\Views\\MaakAfspraakView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2027-01-01T15:22:53.271Z",
+              "DocumentIndex": 2,
+              "Title": "UpdateViewCommand.cs",
+              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Commands\\UpdateViewCommand.cs",
+              "RelativeDocumentMoniker": "helloWP\\Commands\\UpdateViewCommand.cs",
+              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Commands\\UpdateViewCommand.cs",
+              "RelativeToolTip": "helloWP\\Commands\\UpdateViewCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T13:11:40.325Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "AdminView.xaml.cs",
-              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Views\\AdminView.xaml.cs",
-              "RelativeDocumentMoniker": "helloWP\\Views\\AdminView.xaml.cs",
-              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Views\\AdminView.xaml.cs",
-              "RelativeToolTip": "helloWP\\Views\\AdminView.xaml.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T14:29:28.659Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "ReadOnlyView.xaml",
-              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Views\\ReadOnlyView.xaml",
-              "RelativeDocumentMoniker": "helloWP\\Views\\ReadOnlyView.xaml",
-              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Views\\ReadOnlyView.xaml",
-              "RelativeToolTip": "helloWP\\Views\\ReadOnlyView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-31T11:43:23.034Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ReadOnlyView.xaml.cs",
-              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Views\\ReadOnlyView.xaml.cs",
-              "RelativeDocumentMoniker": "helloWP\\Views\\ReadOnlyView.xaml.cs",
-              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Views\\ReadOnlyView.xaml.cs",
-              "RelativeToolTip": "helloWP\\Views\\ReadOnlyView.xaml.cs",
-              "ViewState": "AgIAAD0AAAAAAAAAAAAkwJYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T14:38:32.998Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
               "Title": "AdminView.xaml",
               "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Views\\AdminView.xaml",
               "RelativeDocumentMoniker": "helloWP\\Views\\AdminView.xaml",
@@ -321,34 +309,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "UpdateViewCommand.cs",
-              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Commands\\UpdateViewCommand.cs",
-              "RelativeDocumentMoniker": "helloWP\\Commands\\UpdateViewCommand.cs",
-              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Commands\\UpdateViewCommand.cs",
-              "RelativeToolTip": "helloWP\\Commands\\UpdateViewCommand.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAuwB8AAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-31T13:11:40.325Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "helloWP\\MainWindow.xaml",
-              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\MainWindow.xaml",
-              "RelativeToolTip": "helloWP\\MainWindow.xaml",
+              "DocumentIndex": 6,
+              "Title": "MaakAfspraakView.xaml",
+              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Views\\MaakAfspraakView.xaml",
+              "RelativeDocumentMoniker": "helloWP\\Views\\MaakAfspraakView.xaml",
+              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Views\\MaakAfspraakView.xaml",
+              "RelativeToolTip": "helloWP\\Views\\MaakAfspraakView.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-30T13:28:12.451Z",
+              "WhenOpened": "2027-01-01T15:22:53.271Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "AdminViewModel.cs",
               "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\ViewModels\\AdminViewModel.cs",
               "RelativeDocumentMoniker": "helloWP\\ViewModels\\AdminViewModel.cs",
@@ -362,21 +336,21 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "helloWP\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\MainWindow.xaml.cs",
-              "RelativeToolTip": "helloWP\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAMAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "helloWP\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\ViewModels\\MainViewModel.cs*",
+              "RelativeToolTip": "helloWP\\ViewModels\\MainViewModel.cs*",
+              "ViewState": "AgIAABoAAAAAAAAAAAA5wB8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T13:26:56.983Z",
+              "WhenOpened": "2027-01-01T16:46:53.89Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 8,
               "Title": "App.xaml",
               "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\App.xaml",
               "RelativeDocumentMoniker": "helloWP\\App.xaml",
@@ -389,85 +363,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "App.xaml.cs",
-              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\App.xaml.cs",
-              "RelativeDocumentMoniker": "helloWP\\App.xaml.cs",
-              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\App.xaml.cs",
-              "RelativeToolTip": "helloWP\\App.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-31T15:33:11.555Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "MainViewModel.cs",
-              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\ViewModels\\MainViewModel.cs",
-              "RelativeDocumentMoniker": "helloWP\\ViewModels\\MainViewModel.cs",
-              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\ViewModels\\MainViewModel.cs",
-              "RelativeToolTip": "helloWP\\ViewModels\\MainViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T13:25:52.488Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "MaakAfspraakViewModel.cs",
-              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\ViewModels\\MaakAfspraakViewModel.cs",
-              "RelativeDocumentMoniker": "helloWP\\ViewModels\\MaakAfspraakViewModel.cs",
-              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\ViewModels\\MaakAfspraakViewModel.cs",
-              "RelativeToolTip": "helloWP\\ViewModels\\MaakAfspraakViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2027-01-01T09:15:56.126Z",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "helloWP\\MainWindow.xaml",
+              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\MainWindow.xaml",
+              "RelativeToolTip": "helloWP\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-30T13:28:12.451Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 14,
-              "Title": "Bootstrapper.cs",
-              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Bootstrapper.cs",
-              "RelativeDocumentMoniker": "helloWP\\Bootstrapper.cs",
-              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Bootstrapper.cs",
-              "RelativeToolTip": "helloWP\\Bootstrapper.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T13:24:31.156Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "AssemblyInfo.cs",
-              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\AssemblyInfo.cs",
-              "RelativeDocumentMoniker": "helloWP\\AssemblyInfo.cs",
-              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\AssemblyInfo.cs",
-              "RelativeToolTip": "helloWP\\AssemblyInfo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-31T15:32:26.661Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "ReadOnlyViewModel.cs",
-              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\ViewModels\\ReadOnlyViewModel.cs",
-              "RelativeDocumentMoniker": "helloWP\\ViewModels\\ReadOnlyViewModel.cs",
-              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\ViewModels\\ReadOnlyViewModel.cs",
-              "RelativeToolTip": "helloWP\\ViewModels\\ReadOnlyViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2027-01-01T09:31:28.048Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
               "Title": "BaseViewModel.cs",
               "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\ViewModels\\BaseViewModel.cs",
               "RelativeDocumentMoniker": "helloWP\\ViewModels\\BaseViewModel.cs",
@@ -480,7 +389,110 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ReadOnlyViewModel.cs",
+              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\ViewModels\\ReadOnlyViewModel.cs",
+              "RelativeDocumentMoniker": "helloWP\\ViewModels\\ReadOnlyViewModel.cs",
+              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\ViewModels\\ReadOnlyViewModel.cs",
+              "RelativeToolTip": "helloWP\\ViewModels\\ReadOnlyViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T09:31:28.048Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminView.xaml.cs",
+              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Views\\AdminView.xaml.cs",
+              "RelativeDocumentMoniker": "helloWP\\Views\\AdminView.xaml.cs",
+              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Views\\AdminView.xaml.cs",
+              "RelativeToolTip": "helloWP\\Views\\AdminView.xaml.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAowJsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T14:29:28.659Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ReadOnlyView.xaml",
+              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Views\\ReadOnlyView.xaml",
+              "RelativeDocumentMoniker": "helloWP\\Views\\ReadOnlyView.xaml",
+              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Views\\ReadOnlyView.xaml",
+              "RelativeToolTip": "helloWP\\Views\\ReadOnlyView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-31T11:43:23.034Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "helloWP\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\MainWindow.xaml.cs",
+              "RelativeToolTip": "helloWP\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T13:26:56.983Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ShellVIewModel.cs",
+              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\ViewModels\\ShellVIewModel.cs",
+              "RelativeDocumentMoniker": "helloWP\\ViewModels\\ShellVIewModel.cs",
+              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\ViewModels\\ShellVIewModel.cs",
+              "RelativeToolTip": "helloWP\\ViewModels\\ShellVIewModel.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T13:24:10.461Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ReadOnlyView.xaml.cs",
+              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Views\\ReadOnlyView.xaml.cs",
+              "RelativeDocumentMoniker": "helloWP\\Views\\ReadOnlyView.xaml.cs",
+              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Views\\ReadOnlyView.xaml.cs",
+              "RelativeToolTip": "helloWP\\Views\\ReadOnlyView.xaml.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAkwJYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T14:38:32.998Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Bootstrapper.cs",
+              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Bootstrapper.cs",
+              "RelativeDocumentMoniker": "helloWP\\Bootstrapper.cs",
+              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\Bootstrapper.cs",
+              "RelativeToolTip": "helloWP\\Bootstrapper.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T13:24:31.156Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 18,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "helloWP\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\AssemblyInfo.cs",
+              "RelativeToolTip": "helloWP\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T15:32:26.661Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
               "Title": "create_Afdelingen.sql ",
               "DocumentMoniker": "C:\\Repos\\OpdrachtZorgcentrum\\source\\repos\\wpf\\Zorgcentrum\\infrastructuur\\create_Afdelingen.sql",
               "RelativeDocumentMoniker": "..\\OpdrachtZorgcentrum\\source\\repos\\wpf\\Zorgcentrum\\infrastructuur\\create_Afdelingen.sql",
@@ -492,7 +504,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "create_Patienten.sql ",
               "DocumentMoniker": "C:\\Repos\\OpdrachtZorgcentrum\\source\\repos\\wpf\\Zorgcentrum\\infrastructuur\\create_Patienten.sql",
               "RelativeDocumentMoniker": "..\\OpdrachtZorgcentrum\\source\\repos\\wpf\\Zorgcentrum\\infrastructuur\\create_Patienten.sql",
@@ -504,7 +516,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "Microsoft.Common.CurrentVersion.targets",
               "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
               "RelativeDocumentMoniker": "..\\..\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
@@ -517,7 +529,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "IAfpsraakRepository.cs",
               "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\infrastructuur\\IAfpsraakRepository.cs",
               "RelativeDocumentMoniker": "infrastructuur\\IAfpsraakRepository.cs",
@@ -530,7 +542,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 23,
               "Title": "helloWP",
               "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\helloWP.csproj",
               "RelativeDocumentMoniker": "helloWP\\helloWP.csproj",
@@ -543,7 +555,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 27,
               "Title": "XamlReader.cs",
               "DocumentMoniker": "C:\\Users\\Sebas\\AppData\\Local\\Temp\\.vsdbgsrc\\4deff11bceba094132da15ad863a9f1a4433f10ef4bcf6884bb2d00ae83a1ae0\\XamlReader.cs",
               "RelativeDocumentMoniker": "..\\..\\Users\\Sebas\\AppData\\Local\\Temp\\.vsdbgsrc\\4deff11bceba094132da15ad863a9f1a4433f10ef4bcf6884bb2d00ae83a1ae0\\XamlReader.cs",
@@ -556,7 +568,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 26,
               "Title": "~vslf0td23m.sql ",
               "DocumentMoniker": "C:\\Users\\Sebas\\AppData\\Local\\Temp\\~vslf0td23m.sql",
               "RelativeDocumentMoniker": "..\\..\\Users\\Sebas\\AppData\\Local\\Temp\\~vslf0td23m.sql",
@@ -568,7 +580,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 25,
               "Title": "Afspraak.cs",
               "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\Zorgcentrum.Domein.sln\\Afspraak.cs",
               "RelativeDocumentMoniker": "Zorgcentrum.Domein.sln\\Afspraak.cs",
@@ -581,7 +593,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 24,
               "Title": "create_Afspraken.sql ",
               "DocumentMoniker": "C:\\Repos\\OpdrachtZorgcentrum\\source\\repos\\wpf\\Zorgcentrum\\infrastructuur\\create_Afspraken.sql",
               "RelativeDocumentMoniker": "..\\OpdrachtZorgcentrum\\source\\repos\\wpf\\Zorgcentrum\\infrastructuur\\create_Afspraken.sql",
@@ -593,7 +605,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 28,
               "Title": "infrastructuur.cs",
               "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\infrastructuur\\infrastructuur.cs",
               "RelativeDocumentMoniker": "infrastructuur\\infrastructuur.cs",
@@ -602,19 +614,6 @@
               "ViewState": "AgIAABsAAAAAAAAAAADgvyQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-30T16:58:33.509Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "ShellVIewModel.cs",
-              "DocumentMoniker": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\ViewModels\\ShellVIewModel.cs",
-              "RelativeDocumentMoniker": "helloWP\\ViewModels\\ShellVIewModel.cs",
-              "ToolTip": "C:\\Repos\\FinaleVersie_zorgcentrum\\helloWP\\ViewModels\\ShellVIewModel.cs",
-              "RelativeToolTip": "helloWP\\ViewModels\\ShellVIewModel.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAABoAAAACAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T13:24:10.461Z",
               "OwnerCaption": "%2"
             },
             {

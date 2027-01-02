@@ -11,30 +11,30 @@ d:DesignHeight="450" d:DesignWidth="800" Background="White" >
     <Grid Margin="0,-14,-169,8">
         <Label x:Name="titleLabel" FontSize="20" Content="Zorgcentrum Gebruikersapplicatie" HorizontalAlignment="Left" Margin="128,-51,0,0" VerticalAlignment="Top" Height="40"/>
 
-        <Label Content="gebruik deze om een nieuwe afspraak te maken&#xD;&#xA;" HorizontalAlignment="Left" Margin="283,8,0,0" VerticalAlignment="Top" RenderTransformOrigin="1.62,0.597"/>
-        <TextBox x:Name="type" HorizontalAlignment="Left" Margin="100,-200,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Center" Width="60" />
-        <TextBox x:Name="DatumTijdStart" HorizontalAlignment="Left" Margin="231,-200,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Center" Width="60" />
-        <TextBox x:Name="duurmin" HorizontalAlignment="Left" Margin="373,-200,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Center" Width="60" />
-        <TextBox x:Name="RijksregisterNrPatiënt" HorizontalAlignment="Left" TextWrapping="Wrap" Text="" VerticalAlignment="Center" Width="60" Margin="517,-200,0,0" />
-        <TextBox x:Name="RijksregisterNrArts" HorizontalAlignment="Left" TextWrapping="Wrap" Text="" VerticalAlignment="Center" Width="60" Margin="660,-200,0,0" />
-        <TextBox x:Name="type_Copy" HorizontalAlignment="Left" Margin="166,214,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="60" />
-        <TextBox x:Name="type_Copy1" HorizontalAlignment="Left" Margin="371,214,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="60" />
-        <TextBox x:Name="type_Copy2" HorizontalAlignment="Left" Margin="566,214,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="60" />
+        <Label Content="gebruik deze om een nieuwe afspraak te maken&#xD;&#xA;" HorizontalAlignment="Left" Margin="237,8,0,0" VerticalAlignment="Top" RenderTransformOrigin="1.62,0.597"/>
+        <TextBox x:Name="type" HorizontalAlignment="Left" Margin="54,119,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="60" />
+        <TextBox x:Name="DatumTijdStart" HorizontalAlignment="Left" Margin="185,119,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="60" />
+        <TextBox x:Name="duurmin" HorizontalAlignment="Left" Margin="327,119,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="60" />
+        <TextBox x:Name="RijksregisterNrPatiënt" HorizontalAlignment="Left" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="60" Margin="471,119,0,0" />
+        <TextBox x:Name="RijksregisterNrArts" HorizontalAlignment="Left" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="60" Margin="614,119,0,0" />
+        <TextBox x:Name="type_Copy" HorizontalAlignment="Left" Margin="120,214,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="60" />
+        <TextBox x:Name="type_Copy1" HorizontalAlignment="Left" Margin="325,214,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="60" />
+        <TextBox x:Name="type_Copy2" HorizontalAlignment="Left" Margin="520,214,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="60" />
 
 
 
-        <Label Content="type" HorizontalAlignment="Left" Margin="114,92,0,0" VerticalAlignment="Top" RenderTransformOrigin="1.62,0.597" Height="30"/>
-        <Label Content="DatumTijdStart" HorizontalAlignment="Left" Margin="215,92,0,0" VerticalAlignment="Top" RenderTransformOrigin="1.62,0.597" Height="30"/>
-        <Label Content="Duurmin" HorizontalAlignment="Left" Margin="375,89,0,0" VerticalAlignment="Top" RenderTransformOrigin="1.62,0.597" Height="30"/>
-        <Label Content="RijksregisterNrPatiënt" HorizontalAlignment="Left" Margin="486,89,0,0" VerticalAlignment="Top" RenderTransformOrigin="1.62,0.597" Height="30"/>
-        <Label Content="RijksregisterNrArts" HorizontalAlignment="Left" Margin="636,89,0,0" VerticalAlignment="Top" RenderTransformOrigin="1.62,0.597" Height="30"/>
-        <Label Content="AfdelingCode" HorizontalAlignment="Left" Margin="155,184,0,0" VerticalAlignment="Top" RenderTransformOrigin="1.62,0.597" Height="30"/>
-        <Label Content="extra1" HorizontalAlignment="Left" Margin="380,184,0,0" VerticalAlignment="Top" RenderTransformOrigin="1.62,0.597" Height="30"/>
-        <Label Content="extra2" HorizontalAlignment="Left" Margin="575,181,0,0" VerticalAlignment="Top" RenderTransformOrigin="1.62,0.597" Height="30"/>
+        <Label Content="type" HorizontalAlignment="Left" Margin="68,92,0,0" VerticalAlignment="Top" RenderTransformOrigin="1.62,0.597" Height="30"/>
+        <Label Content="DatumTijdStart" HorizontalAlignment="Left" Margin="169,92,0,0" VerticalAlignment="Top" RenderTransformOrigin="1.62,0.597" Height="30"/>
+        <Label Content="Duurmin" HorizontalAlignment="Left" Margin="329,89,0,0" VerticalAlignment="Top" RenderTransformOrigin="1.62,0.597" Height="30"/>
+        <Label Content="RijksregisterNrPatiënt" HorizontalAlignment="Left" Margin="440,89,0,0" VerticalAlignment="Top" RenderTransformOrigin="1.62,0.597" Height="30"/>
+        <Label Content="RijksregisterNrArts" HorizontalAlignment="Left" Margin="590,89,0,0" VerticalAlignment="Top" RenderTransformOrigin="1.62,0.597" Height="30"/>
+        <Label Content="AfdelingCode" HorizontalAlignment="Left" Margin="109,184,0,0" VerticalAlignment="Top" RenderTransformOrigin="1.62,0.597" Height="30"/>
+        <Label Content="extra1" HorizontalAlignment="Left" Margin="334,184,0,0" VerticalAlignment="Top" RenderTransformOrigin="1.62,0.597" Height="30"/>
+        <Label Content="extra2" HorizontalAlignment="Left" Margin="529,181,0,0" VerticalAlignment="Top" RenderTransformOrigin="1.62,0.597" Height="30"/>
 
 
-        <Button Content="Maak Afspraak" HorizontalAlignment="Left" Margin="172,331,0,0" VerticalAlignment="Top" Command= "{Binding MaakAfspraakCommand}" CommandParameter="MaakAfspraak"/>
-        <Button Content="terug" HorizontalAlignment="Left" Margin="551,331,0,0" VerticalAlignment="Top" Command= "{Binding MaakAfspraakCommand}" CommandParameter="MaakAfspraak" Width="79"/>
+        <Button Content="Maak Afspraak" HorizontalAlignment="Left" Margin="126,331,0,0" VerticalAlignment="Top" Command= "{Binding MaakAfspraakCommand}" CommandParameter="MaakAfspraak"/>
+        <Button Content="terug" HorizontalAlignment="Left" Margin="505,331,0,0" VerticalAlignment="Top" Command= "{Binding MaakAfspraakCommand}" CommandParameter="MaakAfspraak" Width="79"/>
 
 
 
