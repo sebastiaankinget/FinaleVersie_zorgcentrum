@@ -93,7 +93,7 @@ namespace helloWP.Views {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/helloWP;V1.0.0.0;component/views/readonlyview.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/helloWP;component/views/readonlyview.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\Views\ReadOnlyView.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

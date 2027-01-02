@@ -82,18 +82,21 @@
                     <Button Content="Filter" Padding="8,2" Click="FilterAfdeling_Click" Width="60" HorizontalAlignment="Left"  />
 
                 </StackPanel>
-               <!-- <Button Content="Maak Afspraak" 
+                <Button Content="Maak Afspraak" 
 Padding="8,4"
 Command="{Binding MaakAfspraakCommand}" 
 CommandParameter="MaakAfspraak"
-               Width="100" Height="28"  />-->
+               Width="100" Height="28"  />
+                <!--
                 <Button Content="Maak Afspraak"
+                        Padding="8,4"
+
         HorizontalAlignment="Left"
         Margin="126,331,0,0"
         VerticalAlignment="Top"
         Command="{Binding DataContext.NavigateCommand, RelativeSource={RelativeSource AncestorType=Window}}"
         CommandParameter="MaakAfspraak" />
-
+-->
 
 
             </StackPanel>
